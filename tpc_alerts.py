@@ -78,6 +78,18 @@ def fetch(interval, period, symbols):
                 if len(df):
                     out[s] = df
             if out:
+                for s in [s for s in symbols if s not in out]:   # retry anything the batch left out
+                    for retry in range(2):
+                        time.sleep(3)
+                        try:
+                            df = yf.download(s, period=period, interval=interval, auto_adjust=False,
+                                             progress=False, multi_level_index=False)
+                            df = df.dropna(subset=["Open", "High", "Low", "Close"])
+                            if len(df):
+                                out[s] = df
+                                break
+                        except Exception as e:
+                            print(f"retry {s} {interval} failed: {e}", file=sys.stderr)
                 return out
         except Exception as e:  # network hiccup / rate limit
             print(f"download {interval} attempt {attempt + 1} failed: {e}", file=sys.stderr)
@@ -90,14 +102,18 @@ def to_arrays(df, bar_sec, now_ts):
     t = np.array([int(x.timestamp()) for x in t])
     keep = t + bar_sec <= now_ts            # closed bars only
     vol = df["Volume"].fillna(0).to_numpy(float) if "Volume" in df else np.zeros(len(df))
-    return {
-        "t": t[keep],
-        "o": df["Open"].to_numpy(float)[keep],
-        "h": df["High"].to_numpy(float)[keep],
-        "l": df["Low"].to_numpy(float)[keep],
-        "c": df["Close"].to_numpy(float)[keep],
-        "v": vol[keep],
-    }
+    o = df["Open"].to_numpy(float)[keep]
+    h = df["High"].to_numpy(float)[keep]
+    l = df["Low"].to_numpy(float)[keep]
+    c = df["Close"].to_numpy(float)[keep]
+    # Bad-tick filter: cap wicks on candles whose range is > 8x the typical range of the last 50 candles
+    rng = h - l
+    typical = pd.Series(rng).rolling(50, min_periods=10).median().shift(1).bfill().to_numpy()
+    bad = rng > 8 * np.maximum(typical, 1e-12)
+    body_hi, body_lo = np.maximum(o, c), np.minimum(o, c)
+    h = np.where(bad, np.minimum(h, body_hi + 2 * typical), h)
+    l = np.where(bad, np.maximum(l, body_lo - 2 * typical), l)
+    return {"t": t[keep], "o": o, "h": h, "l": l, "c": c, "v": vol[keep]}
 
 
 # ───────────────────────────── Indicators (Pine-equivalent) ─────────────────────────────
@@ -227,6 +243,7 @@ def replay(name, kind, tf, d):
     events = []
     pos = pending = 0
     entry = stop = sl0 = R = t1 = t2 = realized = 0.0
+    entry_ts = 0
     done1 = False
     p_sl = 0.0
     cur_day, day_losses, eq_r, week, week_start = -1, 0, 0.0, -1, 0.0
@@ -242,6 +259,7 @@ def replay(name, kind, tf, d):
         if pending:                       # fill at this bar's open
             pos, pending = pending, 0
             entry, sl0 = o[i], p_sl
+            entry_ts = int(t[i])
             R = pos * (entry - sl0)
             if R <= 0:
                 pos = 0
@@ -347,8 +365,8 @@ def replay(name, kind, tf, d):
 
     open_txt = None
     if pos:
-        open_txt = (f"{tag}: {'LONG' if pos > 0 else 'SHORT'} from {fmt(entry)}, stop {fmt(stop)}"
-                    f"{' (BE)' if done1 else ''}, last {fmt(c[-1])}")
+        open_txt = (f"{tag}: {'LONG' if pos > 0 else 'SHORT'} from {fmt(entry)} ({ist(entry_ts)}), "
+                    f"stop {fmt(stop)}{' (BE)' if done1 else ''}, TP2 {fmt(t2)}, last {fmt(c[-1])}")
     elif pending:
         open_txt = f"{tag}: {'BUY' if pending > 0 else 'SELL'} signal waiting to fill"
     return events, open_txt
