@@ -38,5 +38,6 @@ jobs:
         run: |
           git config user.name "tpc-alerts-bot"
           git config user.email "tpc-alerts-bot@users.noreply.github.com"
-          git add state.json signals_log.csv 2>/dev/null || true
+          git add state.json
+          if [ -f signals_log.csv ]; then git add signals_log.csv; fi
           git diff --cached --quiet || (git commit -m "Update alert state" && git push)
