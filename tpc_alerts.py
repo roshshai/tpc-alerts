@@ -281,7 +281,8 @@ def replay(name, kind, tf, d):
                     stop = entry + pos * BE_OFFSET_R * R
                     events.append((close_ts, "TP1",
                                    f"TP1 HIT {tag}\n{fmt(t1)} reached: 50% closed at +1R.\n"
-                                   f"Stop moved to {fmt(stop)} (breakeven).\nRunner target TP2 {fmt(t2)}"))
+                                   f"Stop moved to {fmt(stop)} (breakeven).\nRunner target TP2 {fmt(t2)}",
+                                   {"TP1 hit": t1, "New stop": stop, "TP2": t2}))
                 if done1 and ((pos > 0 and h[i] >= t2) or (pos < 0 and l[i] <= t2)):
                     exit_px, why = t2, "TP2 target"
                 elif is_idx and session_filter and ((close_ts + IST) % 86400) // 60 >= 915:
@@ -295,7 +296,7 @@ def replay(name, kind, tf, d):
                 side = "LONG" if pos > 0 else "SHORT"
                 events.append((close_ts, "EXIT",
                                f"EXIT {tag} {side}\nClosed at {fmt(exit_px)} by {why}.\n"
-                               f"Trade result: {r:+.2f}R (before costs)"))
+                               f"Trade result: {r:+.2f}R (before costs)", {"Closed at": exit_px}))
                 pos = 0
 
         if pos or pending:
@@ -336,7 +337,8 @@ def replay(name, kind, tf, d):
             events.append((close_ts, "SIGNAL",
                            f"BUY {tag}\nEntry ~{fmt(C)}\nSL {fmt(p_sl)}\n"
                            f"TP1 {fmt(C + TP1_R * r_)} (1R, close 50%)\nTP2 {fmt(C + tp2_r * r_)} ({tp2_r:g}R)\n"
-                           f"Signal bar closed {ist(close_ts)}"))
+                           f"Signal bar closed {ist(close_ts)}",
+                           {"Entry ~": C, "SL": p_sl, "TP1": C + TP1_R * r_, "TP2": C + tp2_r * r_}))
         else:
             pbh = I["pbHigh"][i]
             if not (e20 < e50 and C < e50 and pbh >= e20 - 0.1 * atr and pbh <= e50 + zone * atr):
@@ -361,7 +363,8 @@ def replay(name, kind, tf, d):
             events.append((close_ts, "SIGNAL",
                            f"SELL {tag}\nEntry ~{fmt(C)}\nSL {fmt(p_sl)}\n"
                            f"TP1 {fmt(C - TP1_R * r_)} (1R, close 50%)\nTP2 {fmt(C - tp2_r * r_)} ({tp2_r:g}R)\n"
-                           f"Signal bar closed {ist(close_ts)}"))
+                           f"Signal bar closed {ist(close_ts)}",
+                           {"Entry ~": C, "SL": p_sl, "TP1": C - TP1_R * r_, "TP2": C - tp2_r * r_}))
 
     open_txt = None
     if pos:
@@ -412,12 +415,49 @@ def log_row(ts, asset, tf, kind, text):
 
 
 # ───────────────────────────── Main ─────────────────────────────
+# ───────────────────────────── Spot conversion (gold / silver) ─────────────────────────────
+SPOT_API = {"XAUUSD": ("GC=F", "https://api.gold-api.com/price/XAU"),
+            "XAGUSD": ("SI=F", "https://api.gold-api.com/price/XAG")}
+
+
+def spot_gaps():
+    """Current futures-minus-spot gap for gold and silver, e.g. {"XAUUSD": 23.4}. Missing on failure."""
+    gaps = {}
+    try:
+        fut = yf.download([f for f, _ in SPOT_API.values()], period="1d", interval="1m",
+                          group_by="ticker", auto_adjust=False, progress=False)
+    except Exception as e:
+        print(f"futures quote failed: {e}", file=sys.stderr)
+        return gaps
+    for name, (fsym, url) in SPOT_API.items():
+        try:
+            f_last = float(fut[fsym]["Close"].dropna().iloc[-1])
+            req = urllib.request.Request(url, headers={"User-Agent": "tpc-alerts"})
+            with urllib.request.urlopen(req, timeout=10) as r:
+                spot = float(json.load(r)["price"])
+            gap = f_last - spot
+            if abs(gap) < 0.03 * spot:            # sanity check: ignore obviously bad quotes
+                gaps[name] = gap
+        except Exception as e:
+            print(f"spot gap {name} failed: {e}", file=sys.stderr)
+    return gaps
+
+
+def spot_block(name, levels, gaps):
+    if name not in gaps or not levels:
+        return ""
+    g = gaps[name]
+    lines = "\n".join(f"{k} {fmt(v - g)}" for k, v in levels.items())
+    return (f"\n\nSpot {name} equivalent (futures {g:+.2f} vs spot):\n{lines}")
+
+
 def main():
     now = int(time.time())
     state = load_state()
     first_run = not state["last_event"]
     wanted = [x.strip() for x in os.environ.get("TIMEFRAMES", "5m,15m,1h").split(",") if x.strip() in TIMEFRAMES]
     open_positions, errors = [], []
+    gaps = spot_gaps()
 
     for tf in wanted:
         interval, period, bar_sec, _, _ = TIMEFRAMES[tf]
@@ -441,10 +481,11 @@ def main():
                 state["last_event"][key] = now
                 continue
             max_age = 3 * bar_sec + 1800          # skip stale events after an outage
-            for ts, kind_ev, text in events:
+            for ts, kind_ev, text, levels in events:
                 if ts <= last:
                     continue
                 if now - ts <= max_age:
+                    text = text + spot_block(name, levels, gaps)
                     if send(text):
                         log_row(ts, name, tf, kind_ev, text)
                         state["sent_since_heartbeat"] = state.get("sent_since_heartbeat", 0) + 1
@@ -459,6 +500,8 @@ def main():
         msg = (f"TPC alerts running ({today_ist.strftime('%d %b')}).\n"
                f"Alerts since last check-in: {state.get('sent_since_heartbeat', 0)}\n"
                + ("Open positions:\n" + "\n".join(open_positions) if open_positions else "No open positions.")
+               + "".join(f"\n{n} futures-spot gap now {g:+.2f} (subtract from futures levels for spot)"
+                         for n, g in gaps.items())
                + (f"\nData problems: {', '.join(errors)}" if errors else ""))
         if send(msg):
             state["last_heartbeat"] = today_ist.strftime("%Y-%m-%d")
