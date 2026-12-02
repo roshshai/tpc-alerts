@@ -7,3 +7,4 @@ time_ist,asset,timeframe,event,details
 02 Dec 15:10 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) SHORT | Closed at 25,572.88 by TP2 target. | Trade result: +1.25R (before costs)"
 02 Dec 15:15 IST,NIFTY,15m,EXIT,"EXIT NIFTY (15m · Intraday) SHORT | Closed at 25,597.95 by 15:15 square-off. | Trade result: +0.08R (before costs)"
 02 Dec 15:15 IST,SENSEX,15m,EXIT,"EXIT SENSEX (15m · Intraday) SHORT | Closed at 83,448.82 by 15:15 square-off. | Trade result: -0.12R (before costs)"
+02 Dec 17:05 IST,XAUUSD,5m,TP1,"TP1 HIT XAUUSD (5m · Active) | 3,662.00 reached: 50% closed at +1R. | Stop moved to 3,653.72 (breakeven). | Runner target TP2 3,666.60 |  | Spot XAUUSD equivalent (futures +25.63 vs spot): | TP1 hit 3,636.37 | New stop 3,628.09 | TP2 3,640.97"
