@@ -8,3 +8,5 @@ time_ist,asset,timeframe,event,details
 02 Dec 15:15 IST,NIFTY,15m,EXIT,"EXIT NIFTY (15m · Intraday) SHORT | Closed at 25,597.95 by 15:15 square-off. | Trade result: +0.08R (before costs)"
 02 Dec 15:15 IST,SENSEX,15m,EXIT,"EXIT SENSEX (15m · Intraday) SHORT | Closed at 83,448.82 by 15:15 square-off. | Trade result: -0.12R (before costs)"
 02 Dec 17:05 IST,XAUUSD,5m,TP1,"TP1 HIT XAUUSD (5m · Active) | 3,662.00 reached: 50% closed at +1R. | Stop moved to 3,653.72 (breakeven). | Runner target TP2 3,666.60 |  | Spot XAUUSD equivalent (futures +25.63 vs spot): | TP1 hit 3,636.37 | New stop 3,628.09 | TP2 3,640.97"
+02 Dec 17:55 IST,XAUUSD,5m,EXIT,"EXIT XAUUSD (5m · Active) LONG | Closed at 3,665.60 by TP2 target. | Trade result: +1.25R (before costs) |  | Spot XAUUSD equivalent (futures +30.38 vs spot): | Closed at 3,635.22"
+02 Dec 17:55 IST,XAUUSD,5m,SIGNAL,"BUY XAUUSD (5m · Active) | Entry ~3,665.30 | SL 3,657.40 | TP1 3,673.20 (1R, close 50%) | TP2 3,677.15 (1.5R) | Signal bar closed 02 Dec 17:55 IST |  | Spot XAUUSD equivalent (futures +30.38 vs spot): | Entry ~ 3,634.92 | SL 3,627.02 | TP1 3,642.82 | TP2 3,646.77"
