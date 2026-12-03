@@ -41,3 +41,4 @@ time_ist,asset,timeframe,event,details
 03 Dec 12:35 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) SHORT | Closed at 83,110.65 by TP2 target. | Trade result: +1.25R (before costs)"
 03 Dec 13:10 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) SHORT | Closed at 25,547.40 by stop loss. | Trade result: -1.00R (before costs)"
 03 Dec 13:05 IST,XAUUSD,5m,SIGNAL,"BUY XAUUSD (5m · Active) | Entry ~3,693.70 | SL 3,683.18 | TP1 3,704.22 (1R, close 50%) | TP2 3,709.48 (1.5R) | Signal bar closed 03 Dec 13:05 IST |  | Spot XAUUSD equivalent (futures +28.68 vs spot): | Entry ~ 3,665.02 | SL 3,654.50 | TP1 3,675.54 | TP2 3,680.80"
+03 Dec 13:20 IST,NIFTY,5m,SIGNAL,"SELL NIFTY (5m · Active) | Entry ~25,549.60 | SL 25,589.98 | TP1 25,509.22 (1R, close 50%) | TP2 25,489.03 (1.5R) | Signal bar closed 03 Dec 13:20 IST"
