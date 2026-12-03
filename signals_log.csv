@@ -29,3 +29,4 @@ time_ist,asset,timeframe,event,details
 03 Dec 07:15 IST,BTCUSD,15m,EXIT,"EXIT BTCUSD (15m · Intraday) SHORT | Closed at 59,415.49 by stop loss. | Trade result: -1.00R (before costs)"
 03 Dec 08:20 IST,XAGUSD,5m,TP1,TP1 HIT XAGUSD (5m · Active) | 46.00 reached: 50% closed at +1R. | Stop moved to 44.24 (breakeven). | Runner target TP2 46.97 |  | Spot XAGUSD equivalent (futures +0.21 vs spot): | TP1 hit 45.78 | New stop 44.02 | TP2 46.76
 03 Dec 08:30 IST,XAGUSD,15m,TP1,TP1 HIT XAGUSD (15m · Intraday) | 45.94 reached: 50% closed at +1R. | Stop moved to 44.10 (breakeven). | Runner target TP2 47.99 |  | Spot XAGUSD equivalent (futures +0.21 vs spot): | TP1 hit 45.73 | New stop 43.89 | TP2 47.78
+03 Dec 10:25 IST,NIFTY,5m,SIGNAL,"SELL NIFTY (5m · Active) | Entry ~25,599.10 | SL 25,661.30 | TP1 25,536.90 (1R, close 50%) | TP2 25,505.80 (1.5R) | Signal bar closed 03 Dec 10:25 IST"
