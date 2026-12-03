@@ -9,13 +9,13 @@
   "SENSEX|15m": 1796204700,
   "SENSEX|1h": 1796114647,
   "SENSEX|5m": 1796202600,
-  "XAGUSD|15m": 1796114647,
+  "XAGUSD|15m": 1796266800,
   "XAGUSD|1h": 1796114647,
-  "XAGUSD|5m": 1796114647,
+  "XAGUSD|5m": 1796266200,
   "XAUUSD|15m": 1796132700,
   "XAUUSD|1h": 1796114647,
   "XAUUSD|5m": 1796254500
  },
  "last_heartbeat": "2026-12-02",
- "sent_since_heartbeat": 28
+ "sent_since_heartbeat": 30
 }
