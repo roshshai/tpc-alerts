@@ -35,3 +35,4 @@ time_ist,asset,timeframe,event,details
 03 Dec 11:00 IST,BTCUSD,15m,TP1,"TP1 HIT BTCUSD (15m · Intraday) | 57,856.60 reached: 50% closed at +1R. | Stop moved to 58,538.74 (breakeven). | Runner target TP2 57,098.67"
 03 Dec 11:30 IST,BTCUSD,15m,EXIT,"EXIT BTCUSD (15m · Intraday) SHORT | Closed at 57,098.67 by TP2 target. | Trade result: +1.50R (before costs)"
 03 Dec 12:00 IST,NIFTY,5m,TP1,"TP1 HIT NIFTY (5m · Active) | 25,538.30 reached: 50% closed at +1R. | Stop moved to 25,593.65 (breakeven). | Runner target TP2 25,507.55"
+03 Dec 12:00 IST,SENSEX,5m,TP1,"TP1 HIT SENSEX (5m · Active) | 83,215.88 reached: 50% closed at +1R. | Stop moved to 83,405.28 (breakeven). | Runner target TP2 83,110.65"
