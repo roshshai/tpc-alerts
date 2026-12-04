@@ -67,3 +67,4 @@ time_ist,asset,timeframe,event,details
 04 Dec 15:15 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) LONG | Closed at 83,952.56 by 15:15 square-off. | Trade result: +0.16R (before costs)"
 04 Dec 16:40 IST,XAGUSD,5m,EXIT,EXIT XAGUSD (5m · Active) SHORT | Closed at 43.63 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAGUSD equivalent (futures +0.06 vs spot): | Closed at 43.57
 04 Dec 16:55 IST,XAUUSD,5m,EXIT,"EXIT XAUUSD (5m · Active) SHORT | Closed at 3,676.40 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAUUSD equivalent (futures +19.76 vs spot): | Closed at 3,656.64"
+04 Dec 17:45 IST,XAUUSD,15m,SIGNAL,"SELL XAUUSD (15m · Intraday) | Entry ~3,673.70 | SL 3,684.82 | TP1 3,662.58 (1R, close 50%) | TP2 3,651.46 (2R) | Signal bar closed 04 Dec 17:45 IST |  | Spot XAUUSD equivalent (futures +27.13 vs spot): | Entry ~ 3,646.57 | SL 3,657.69 | TP1 3,635.45 | TP2 3,624.33"
