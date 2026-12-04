@@ -65,3 +65,4 @@ time_ist,asset,timeframe,event,details
 04 Dec 14:20 IST,XAGUSD,5m,SIGNAL,"SELL XAGUSD (5m · Active) | Entry ~43.47 | SL 43.63 | TP1 43.30 (1R, close 50%) | TP2 43.21 (1.5R) | Signal bar closed 04 Dec 14:20 IST |  | Spot XAGUSD equivalent (futures +0.05 vs spot): | Entry ~ 43.42 | SL 43.59 | TP1 43.25 | TP2 43.17"
 04 Dec 15:15 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) LONG | Closed at 25,742.30 by 15:15 square-off. | Trade result: +0.76R (before costs)"
 04 Dec 15:15 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) LONG | Closed at 83,952.56 by 15:15 square-off. | Trade result: +0.16R (before costs)"
+04 Dec 16:40 IST,XAGUSD,5m,EXIT,EXIT XAGUSD (5m · Active) SHORT | Closed at 43.63 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAGUSD equivalent (futures +0.06 vs spot): | Closed at 43.57
