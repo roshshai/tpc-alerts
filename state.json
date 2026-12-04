@@ -14,8 +14,8 @@
   "XAGUSD|5m": 1796382600,
   "XAUUSD|15m": 1796339700,
   "XAUUSD|1h": 1796114647,
-  "XAUUSD|5m": 1796367900
+  "XAUUSD|5m": 1796383500
  },
  "last_heartbeat": "2026-12-04",
- "sent_since_heartbeat": 9
+ "sent_since_heartbeat": 10
 }

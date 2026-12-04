@@ -66,3 +66,4 @@ time_ist,asset,timeframe,event,details
 04 Dec 15:15 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) LONG | Closed at 25,742.30 by 15:15 square-off. | Trade result: +0.76R (before costs)"
 04 Dec 15:15 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) LONG | Closed at 83,952.56 by 15:15 square-off. | Trade result: +0.16R (before costs)"
 04 Dec 16:40 IST,XAGUSD,5m,EXIT,EXIT XAGUSD (5m · Active) SHORT | Closed at 43.63 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAGUSD equivalent (futures +0.06 vs spot): | Closed at 43.57
+04 Dec 16:55 IST,XAUUSD,5m,EXIT,"EXIT XAUUSD (5m · Active) SHORT | Closed at 3,676.40 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAUUSD equivalent (futures +19.76 vs spot): | Closed at 3,656.64"
