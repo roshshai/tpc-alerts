@@ -79,3 +79,4 @@ time_ist,asset,timeframe,event,details
 04 Dec 21:35 IST,XAUUSD,5m,TP1,"TP1 HIT XAUUSD (5m · Active) | 3,767.52 reached: 50% closed at +1R. | Stop moved to 3,753.01 (breakeven). | Runner target TP2 3,775.58 |  | Spot XAUUSD equivalent (futures +20.22 vs spot): | TP1 hit 3,747.30 | New stop 3,732.79 | TP2 3,755.36"
 04 Dec 21:40 IST,XAUUSD,5m,EXIT,"EXIT XAUUSD (5m · Active) LONG | Closed at 3,775.58 by TP2 target. | Trade result: +1.25R (before costs) |  | Spot XAUUSD equivalent (futures +20.22 vs spot): | Closed at 3,755.36"
 04 Dec 21:35 IST,XAGUSD,5m,TP1,TP1 HIT XAGUSD (5m · Active) | 45.79 reached: 50% closed at +1R. | Stop moved to 45.49 (breakeven). | Runner target TP2 45.96 |  | Spot XAGUSD equivalent (futures +0.06 vs spot): | TP1 hit 45.73 | New stop 45.43 | TP2 45.90
+04 Dec 21:40 IST,XAGUSD,5m,EXIT,EXIT XAGUSD (5m · Active) LONG | Closed at 45.96 by TP2 target. | Trade result: +1.25R (before costs)
