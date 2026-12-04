@@ -80,3 +80,4 @@ time_ist,asset,timeframe,event,details
 04 Dec 21:40 IST,XAUUSD,5m,EXIT,"EXIT XAUUSD (5m · Active) LONG | Closed at 3,775.58 by TP2 target. | Trade result: +1.25R (before costs) |  | Spot XAUUSD equivalent (futures +20.22 vs spot): | Closed at 3,755.36"
 04 Dec 21:35 IST,XAGUSD,5m,TP1,TP1 HIT XAGUSD (5m · Active) | 45.79 reached: 50% closed at +1R. | Stop moved to 45.49 (breakeven). | Runner target TP2 45.96 |  | Spot XAGUSD equivalent (futures +0.06 vs spot): | TP1 hit 45.73 | New stop 45.43 | TP2 45.90
 04 Dec 21:40 IST,XAGUSD,5m,EXIT,EXIT XAGUSD (5m · Active) LONG | Closed at 45.96 by TP2 target. | Trade result: +1.25R (before costs)
+05 Dec 04:15 IST,BTCUSD,15m,SIGNAL,"SELL BTCUSD (15m · Intraday) | Entry ~47,303.66 | SL 48,781.96 | TP1 45,825.36 (1R, close 50%) | TP2 44,347.06 (2R) | Signal bar closed 05 Dec 04:15 IST"
