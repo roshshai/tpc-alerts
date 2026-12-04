@@ -8,7 +8,7 @@
   "NIFTY|5m": 1796377500,
   "SENSEX|15m": 1796204700,
   "SENSEX|1h": 1796114647,
-  "SENSEX|5m": 1796360700,
+  "SENSEX|5m": 1796377500,
   "XAGUSD|15m": 1796362200,
   "XAGUSD|1h": 1796114647,
   "XAGUSD|5m": 1796374200,
@@ -17,5 +17,5 @@
   "XAUUSD|5m": 1796367900
  },
  "last_heartbeat": "2026-12-04",
- "sent_since_heartbeat": 7
+ "sent_since_heartbeat": 8
 }
