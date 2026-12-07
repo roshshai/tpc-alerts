@@ -114,3 +114,4 @@ time_ist,asset,timeframe,event,details
 07 Dec 15:00 IST,NIFTY,5m,SIGNAL,"BUY NIFTY (5m · Active) | Entry ~25,813.85 | SL 25,734.00 | TP1 25,893.70 (1R, close 50%) | TP2 25,933.62 (1.5R) | Signal bar closed 07 Dec 15:00 IST"
 07 Dec 15:15 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) LONG | Closed at 25,833.65 by 15:15 square-off. | Trade result: +0.24R (before costs)"
 07 Dec 15:10 IST,XAGUSD,5m,EXIT,EXIT XAGUSD (5m · Active) LONG | Closed at 46.23 by breakeven stop. | Trade result: +0.55R (before costs) |  | Spot XAGUSD equivalent (futures +0.15 vs spot): | Closed at 46.08
+07 Dec 16:15 IST,BTCUSD,15m,EXIT,"EXIT BTCUSD (15m · Intraday) LONG | Closed at 47,718.80 by stop loss. | Trade result: -1.00R (before costs)"
