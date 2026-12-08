@@ -131,3 +131,4 @@ time_ist,asset,timeframe,event,details
 08 Dec 02:55 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) LONG | Closed at 47,325.76 by stop loss. | Trade result: -1.00R (before costs)"
 08 Dec 06:00 IST,BTCUSD,15m,EXIT,"EXIT BTCUSD (15m · Intraday) LONG | Closed at 47,154.40 by stop loss. | Trade result: -1.00R (before costs)"
 08 Dec 07:55 IST,BTCUSD,5m,SIGNAL,"SELL BTCUSD (5m · Active) | Entry ~46,968.79 | SL 47,250.44 | TP1 46,687.14 (1R, close 50%) | TP2 46,546.31 (1.5R) | Signal bar closed 08 Dec 07:55 IST"
+08 Dec 08:05 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) SHORT | Closed at 47,250.44 by stop loss. | Trade result: -1.00R (before costs)"
