@@ -2,7 +2,7 @@
  "last_event": {
   "BTCUSD|15m": 1796689800,
   "BTCUSD|1h": 1796554800,
-  "BTCUSD|5m": 1796678700,
+  "BTCUSD|5m": 1796696700,
   "NIFTY|15m": 1796204700,
   "NIFTY|1h": 1796114647,
   "NIFTY|5m": 1796636700,
@@ -17,5 +17,5 @@
   "XAUUSD|5m": 1796658300
  },
  "last_heartbeat": "2026-12-07",
- "sent_since_heartbeat": 35
+ "sent_since_heartbeat": 36
 }
