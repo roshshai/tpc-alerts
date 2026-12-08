@@ -152,3 +152,4 @@ time_ist,asset,timeframe,event,details
 08 Dec 13:10 IST,XAGUSD,5m,EXIT,EXIT XAGUSD (5m · Active) LONG | Closed at 45.86 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAGUSD equivalent (futures +0.03 vs spot): | Closed at 45.84
 08 Dec 13:35 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) LONG | Closed at 84,727.76 by stop loss. | Trade result: -1.00R (before costs)"
 08 Dec 14:20 IST,BTCUSD,5m,SIGNAL,"BUY BTCUSD (5m · Active) | Entry ~47,677.61 | SL 47,363.42 | TP1 47,991.80 (1R, close 50%) | TP2 48,148.89 (1.5R) | Signal bar closed 08 Dec 14:20 IST"
+08 Dec 14:30 IST,NIFTY,15m,SIGNAL,"BUY NIFTY (15m · Intraday) | Entry ~25,987.55 | SL 25,915.69 | TP1 26,059.41 (1R, close 50%) | TP2 26,131.27 (2R) | Signal bar closed 08 Dec 14:30 IST"
