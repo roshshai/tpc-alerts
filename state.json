@@ -5,10 +5,10 @@
   "BTCUSD|5m": 1796697300,
   "NIFTY|15m": 1796204700,
   "NIFTY|1h": 1796114647,
-  "NIFTY|5m": 1796715900,
+  "NIFTY|5m": 1796716200,
   "SENSEX|15m": 1796204700,
   "SENSEX|1h": 1796114647,
-  "SENSEX|5m": 1796712300,
+  "SENSEX|5m": 1796715300,
   "XAGUSD|15m": 1796391900,
   "XAGUSD|1h": 1796114647,
   "XAGUSD|5m": 1796714400,
@@ -17,5 +17,5 @@
   "XAUUSD|5m": 1796715600
  },
  "last_heartbeat": "2026-12-08",
- "sent_since_heartbeat": 10
+ "sent_since_heartbeat": 12
 }
