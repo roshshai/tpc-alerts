@@ -139,3 +139,4 @@ time_ist,asset,timeframe,event,details
 08 Dec 11:30 IST,BTCUSD,15m,EXIT,"EXIT BTCUSD (15m · Intraday) SHORT | Closed at 47,432.32 by stop loss. | Trade result: -1.00R (before costs)"
 08 Dec 12:15 IST,NIFTY,5m,SIGNAL,"BUY NIFTY (5m · Active) | Entry ~26,033.30 | SL 25,991.04 | TP1 26,075.56 (1R, close 50%) | TP2 26,096.69 (1.5R) | Signal bar closed 08 Dec 12:15 IST"
 08 Dec 12:15 IST,SENSEX,5m,SIGNAL,"BUY SENSEX (5m · Active) | Entry ~84,877.67 | SL 84,744.08 | TP1 85,011.26 (1R, close 50%) | TP2 85,078.06 (1.5R) | Signal bar closed 08 Dec 12:15 IST"
+08 Dec 12:35 IST,XAUUSD,5m,SIGNAL,"BUY XAUUSD (5m · Active) | Entry ~3,812.70 | SL 3,806.24 | TP1 3,819.16 (1R, close 50%) | TP2 3,822.39 (1.5R) | Signal bar closed 08 Dec 12:35 IST"
