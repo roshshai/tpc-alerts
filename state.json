@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.198,
    0.194,
    0.066,
    0.112,
@@ -12,10 +11,10 @@
    0.148,
    0.123,
    0.125,
-   0.072
+   0.072,
+   0.108
   ],
   "XAUUSD": [
-   28.44,
    28.11,
    25.35,
    23.81,
@@ -26,31 +25,40 @@
    26.49,
    22.94,
    21.68,
-   21.65
+   21.65,
+   23.51
   ]
  },
  "keys": {
   "BTCUSD|15m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796765400,
+   "last_bar": 1796766300,
    "trade": {
-    "filled": false,
+    "R": 344.43740525747126,
+    "done1": false,
+    "entry": 47507.8203125,
+    "filled": true,
+    "opened": 1796766300,
+    "realized": 0.0,
     "side": 1,
     "signal_close": 47521.140625,
-    "sl": 47163.38290724253
+    "sl": 47163.38290724253,
+    "stop": 47163.38290724253,
+    "t1": 47852.25771775747,
+    "t2": 48196.69512301494
    }
   },
   "BTCUSD|1h": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796760000,
+   "last_bar": 1796763600,
    "trade": null
   },
   "BTCUSD|5m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796766600,
+   "last_bar": 1796766900,
    "trade": {
     "R": 387.3515625,
     "done1": false,
@@ -105,19 +113,19 @@
   "XAGUSD|15m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796765400,
+   "last_bar": 1796766300,
    "trade": null
   },
   "XAGUSD|1h": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796760000,
+   "last_bar": 1796763600,
    "trade": null
   },
   "XAGUSD|5m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796766300,
+   "last_bar": 1796766600,
    "trade": {
     "R": 0.38500213623046875,
     "done1": false,
@@ -136,19 +144,19 @@
   "XAUUSD|15m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796765400,
+   "last_bar": 1796766300,
    "trade": null
   },
   "XAUUSD|1h": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796760000,
+   "last_bar": 1796763600,
    "trade": null
   },
   "XAUUSD|5m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796766300,
+   "last_bar": 1796766600,
    "trade": null
   }
  },
