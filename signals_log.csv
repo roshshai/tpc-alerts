@@ -155,3 +155,4 @@ time_ist,asset,timeframe,event,details
 08 Dec 14:30 IST,NIFTY,15m,SIGNAL,"BUY NIFTY (15m · Intraday) | Entry ~25,987.55 | SL 25,915.69 | TP1 26,059.41 (1R, close 50%) | TP2 26,131.27 (2R) | Signal bar closed 08 Dec 14:30 IST"
 08 Dec 15:15 IST,NIFTY,15m,EXIT,"EXIT NIFTY (15m · Intraday) LONG | Closed at 25,915.69 by stop loss. | Trade result: -1.00R (before costs)"
 08 Dec 16:00 IST,BTCUSD,15m,SIGNAL,"BUY BTCUSD (15m · Intraday) | Entry ~47,523.40 | SL 47,190.60 | TP1 47,856.20 (1R, close 50%) | TP2 48,188.99 (2R) | Signal bar closed 08 Dec 16:00 IST"
+08 Dec 16:15 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) LONG | Closed at 47,363.42 by stop loss. | Trade result: -1.00R (before costs)"
