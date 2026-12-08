@@ -143,3 +143,5 @@ time_ist,asset,timeframe,event,details
 08 Dec 12:50 IST,XAUUSD,5m,SIGNAL,"BUY XAUUSD (5m · Active) | Entry ~3,813.10 | SL 3,806.28 | TP1 3,819.92 (1R, close 50%) | TP2 3,823.33 (1.5R) | Signal bar closed 08 Dec 12:50 IST |  | Spot XAUUSD equivalent (futures +25.66 vs spot): | Entry ~ 3,787.44 | SL 3,780.62 | TP1 3,794.26 | TP2 3,797.67"
 08 Dec 12:50 IST,XAGUSD,5m,SIGNAL,"BUY XAGUSD (5m · Active) | Entry ~46.01 | SL 45.86 | TP1 46.17 (1R, close 50%) | TP2 46.24 (1.5R) | Signal bar closed 08 Dec 12:50 IST |  | Spot XAGUSD equivalent (futures +0.16 vs spot): | Entry ~ 45.86 | SL 45.71 | TP1 46.01 | TP2 46.09"
 08 Dec 13:05 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) LONG | Closed at 25,991.04 by stop loss. | Trade result: -1.00R (before costs)"
+08 Dec 13:10 IST,XAUUSD,5m,EXIT,"EXIT XAUUSD (5m · Active) LONG | Closed at 3,806.40 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAUUSD equivalent (futures +27.74 vs spot): | Closed at 3,778.66"
+08 Dec 13:15 IST,NIFTY,5m,SIGNAL,"BUY NIFTY (5m · Active) | Entry ~26,037.90 | SL 25,986.95 | TP1 26,088.85 (1R, close 50%) | TP2 26,114.33 (1.5R) | Signal bar closed 08 Dec 13:15 IST"
