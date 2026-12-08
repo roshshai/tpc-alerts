@@ -225,7 +225,7 @@ def ist(ts):
     return datetime.fromtimestamp(ts + IST, tz=timezone.utc).strftime("%d %b %H:%M IST")
 
 
-def replay(name, kind, tf, d):
+def replay(name, kind, tf, d, raw=False):
     """Replay the strategy; return (events, open_position_text)."""
     _, _, bar_sec, mode, htf = TIMEFRAMES[tf]
     rsi_lo, rsi_hi, adx_min, min_conf, tp2_r, max_dl, trig, zone = MODES[mode]
@@ -233,7 +233,7 @@ def replay(name, kind, tf, d):
     t, o, h, l, c = d["t"], d["o"], d["h"], d["l"], d["c"]
     n = len(c)
     if n < 300:
-        return [], None
+        return [] if raw else ([], None)
     I = indicators(d)
     bias = htf_bias(t, h, l, c, htf, kind)
     day = (t + IST) // 86400
@@ -241,6 +241,7 @@ def replay(name, kind, tf, d):
     tag = f"{name} ({tf} · {mode})"
 
     events = []
+    raw_sigs = []                     # raw=True: every bar that meets the entry rules
     pos = pending = 0
     entry = stop = sl0 = R = t1 = t2 = realized = 0.0
     entry_ts = 0
@@ -303,7 +304,7 @@ def replay(name, kind, tf, d):
             continue
         if session_filter and not in_session(kind, int(t[i])):
             continue
-        if day_losses >= max_dl or eq_r < week_start - WEEK_DD_R:
+        if not raw and (day_losses >= max_dl or eq_r < week_start - WEEK_DD_R):
             continue
         b = bias[i]
         if b == 0 or I["adx"][i] < adx_min or i < 1:
@@ -332,6 +333,9 @@ def replay(name, kind, tf, d):
             if is_idx and not np.isnan(vw) and C <= vw:
                 continue
             p_sl = min(I["slLo"][i], C - ATR_MULT * atr)
+            if raw:
+                raw_sigs.append((i, 1, C, p_sl))
+                continue
             pending = 1
             r_ = C - p_sl
             events.append((close_ts, "SIGNAL",
@@ -358,6 +362,9 @@ def replay(name, kind, tf, d):
             if is_idx and not np.isnan(vw) and C >= vw:
                 continue
             p_sl = max(I["slHi"][i], C + ATR_MULT * atr)
+            if raw:
+                raw_sigs.append((i, -1, C, p_sl))
+                continue
             pending = -1
             r_ = p_sl - C
             events.append((close_ts, "SIGNAL",
@@ -366,6 +373,8 @@ def replay(name, kind, tf, d):
                            f"Signal bar closed {ist(close_ts)}",
                            {"Entry ~": C, "SL": p_sl, "TP1": C - TP1_R * r_, "TP2": C - tp2_r * r_}))
 
+    if raw:
+        return raw_sigs
     open_txt = None
     if pos:
         open_txt = (f"{tag}: {'LONG' if pos > 0 else 'SHORT'} from {fmt(entry)} ({ist(entry_ts)}), "
@@ -443,6 +452,20 @@ def spot_gaps():
     return gaps
 
 
+def smooth_gaps(state, fresh):
+    """Keep the last 12 readings per metal and use their median (fetch-timing noise cancels out)."""
+    hist = state.setdefault("gap_hist", {})
+    out = {}
+    for name in SPOT_API:
+        h = hist.get(name, [])
+        if name in fresh:
+            h = (h + [round(fresh[name], 3)])[-12:]
+        hist[name] = h
+        if h:
+            out[name] = float(np.median(h))
+    return out
+
+
 def spot_block(name, levels, gaps):
     if name not in gaps or not levels:
         return ""
@@ -451,13 +474,92 @@ def spot_block(name, levels, gaps):
     return (f"\n\nSpot {name} equivalent (futures {g:+.2f} vs spot):\n{lines}")
 
 
+def manage(name, kind, tf, d, ks, now, gaps, outbox):
+    """Stateful trade tracking for one asset/timeframe. ks = this key's saved state (modified in place)."""
+    _, _, bar_sec, mode, _ = TIMEFRAMES[tf]
+    _, _, _, _, tp2_r, max_dl, _, _ = MODES[mode]
+    t, o, h, l, c = d["t"], d["o"], d["h"], d["l"], d["c"]
+    if len(t) < 300:
+        return
+    tag = f"{name} ({tf} · {mode})"
+    is_idx = kind == "index"
+    max_age = 3 * bar_sec + 1800
+    last_bar = ks.get("last_bar")
+    if last_bar is None:                      # first run for this key: start tracking from now
+        ks["last_bar"] = int(t[-1])
+        ks["trade"] = None
+        return
+    new_idx = [i for i in range(len(t)) if int(t[i]) > last_bar]
+    if not new_idx:
+        return
+    sigs = {i: (side, C, sl) for i, side, C, sl in replay(name, kind, tf, d, raw=True) if i >= new_idx[0]}
+
+    def emit(ts, kind_ev, text, levels):
+        if now - ts <= max_age:
+            outbox.append((ts, name, tf, kind_ev, text + spot_block(name, levels, gaps)))
+
+    for i in new_idx:
+        close_ts = int(t[i]) + bar_sec
+        day = (int(t[i]) + IST) // 86400
+        if ks.get("day") != day:
+            ks["day"], ks["day_losses"] = day, 0
+        tr = ks.get("trade")
+        if tr and not tr["filled"]:           # fill at this bar's open
+            side, entry = tr["side"], float(o[i])
+            R = side * (entry - tr["sl"])
+            if R <= 0:
+                ks["trade"] = tr = None
+            else:
+                tr.update(filled=True, entry=entry, R=R, stop=tr["sl"], done1=False, realized=0.0,
+                          t1=entry + side * TP1_R * R, t2=entry + side * tp2_r * R, opened=int(t[i]))
+        if tr and tr["filled"]:
+            side, R, entry = tr["side"], tr["R"], tr["entry"]
+            exit_px, why = None, ""
+            if (side > 0 and l[i] <= tr["stop"]) or (side < 0 and h[i] >= tr["stop"]):
+                exit_px = min(o[i], tr["stop"]) if side > 0 else max(o[i], tr["stop"])
+                why = "breakeven stop" if tr["done1"] else "stop loss"
+            else:
+                if not tr["done1"] and ((side > 0 and h[i] >= tr["t1"]) or (side < 0 and l[i] <= tr["t1"])):
+                    tr["realized"] += TP1_PCT * TP1_R
+                    tr["done1"] = True
+                    tr["stop"] = entry + side * BE_OFFSET_R * R
+                    emit(close_ts, "TP1", f"TP1 HIT {tag}\n{fmt(tr['t1'])} reached: 50% closed at +1R.\n"
+                         f"Stop moved to {fmt(tr['stop'])} (breakeven).\nRunner target TP2 {fmt(tr['t2'])}",
+                         {"TP1 hit": tr["t1"], "New stop": tr["stop"], "TP2": tr["t2"]})
+                if tr["done1"] and ((side > 0 and h[i] >= tr["t2"]) or (side < 0 and l[i] <= tr["t2"])):
+                    exit_px, why = tr["t2"], "TP2 target"
+                elif is_idx and bar_sec <= 3600 and ((close_ts + IST) % 86400) // 60 >= 915:
+                    exit_px, why = float(c[i]), "15:15 square-off"
+            if exit_px is not None:
+                rem = (1 - TP1_PCT) if tr["done1"] else 1.0
+                r = tr["realized"] + rem * side * (exit_px - entry) / R
+                if r < -0.5:
+                    ks["day_losses"] = ks.get("day_losses", 0) + 1
+                emit(close_ts, "EXIT", f"EXIT {tag} {'LONG' if side > 0 else 'SHORT'}\nClosed at {fmt(exit_px)} by {why}.\n"
+                     f"Trade result: {r:+.2f}R (before costs)", {"Closed at": exit_px})
+                ks["trade"] = tr = None
+        if tr is None and i in sigs and ks.get("day_losses", 0) < max_dl:
+            side, C, sl = sigs[i]
+            r_ = side * (C - sl)
+            ks["trade"] = {"side": side, "sl": float(sl), "filled": False, "signal_close": float(C)}
+            word = "BUY" if side > 0 else "SELL"
+            tp1, tp2 = C + side * TP1_R * r_, C + side * tp2_r * r_
+            emit(close_ts, "SIGNAL", f"{word} {tag}\nEntry ~{fmt(C)}\nSL {fmt(sl)}\n"
+                 f"TP1 {fmt(tp1)} (1R, close 50%)\nTP2 {fmt(tp2)} ({tp2_r:g}R)\nSignal bar closed {ist(close_ts)}",
+                 {"Entry ~": C, "SL": sl, "TP1": tp1, "TP2": tp2})
+        ks["last_bar"] = int(t[i])
+
+
 def main():
     now = int(time.time())
     state = load_state()
-    first_run = not state["last_event"]
+    upgraded = "keys" not in state
+    if upgraded:                               # older state format: start clean
+        state = {"keys": {}, "last_heartbeat": state.get("last_heartbeat", ""),
+                 "sent_since_heartbeat": state.get("sent_since_heartbeat", 0), "gap_hist": {}}
     wanted = [x.strip() for x in os.environ.get("TIMEFRAMES", "5m,15m,1h").split(",") if x.strip() in TIMEFRAMES]
-    open_positions, errors = [], []
-    gaps = spot_gaps()
+    gaps = smooth_gaps(state, spot_gaps())
+    errors, outbox = [], []
 
     for tf in wanted:
         interval, period, bar_sec, _, _ = TIMEFRAMES[tf]
@@ -467,41 +569,40 @@ def main():
             if sym not in data:
                 errors.append(key)
                 continue
-            d = to_arrays(data[sym], bar_sec, now)
             try:
-                events, open_txt = replay(name, kind, tf, d)
+                manage(name, kind, tf, to_arrays(data[sym], bar_sec, now),
+                       state["keys"].setdefault(key, {}), now, gaps, outbox)
             except Exception as e:
                 print(f"{key} failed: {e}", file=sys.stderr)
                 errors.append(key)
-                continue
-            if open_txt:
-                open_positions.append(open_txt)
-            last = state["last_event"].get(key)
-            if last is None:                      # first time: don't replay old history
-                state["last_event"][key] = now
-                continue
-            max_age = 3 * bar_sec + 1800          # skip stale events after an outage
-            for ts, kind_ev, text, levels in events:
-                if ts <= last:
-                    continue
-                if now - ts <= max_age:
-                    text = text + spot_block(name, levels, gaps)
-                    if send(text):
-                        log_row(ts, name, tf, kind_ev, text)
-                        state["sent_since_heartbeat"] = state.get("sent_since_heartbeat", 0) + 1
-                state["last_event"][key] = max(state["last_event"][key], ts)
 
-    if first_run:
-        send("TPC alerts started.\nWatching: " + ", ".join(ASSETS) + "\nTimeframes: " + ", ".join(wanted)
-             + "\nYou will get a message for each new BUY/SELL signal, TP1 hit and exit.")
+    for ts, name, tf, kind_ev, text in sorted(outbox, key=lambda e: e[0]):   # stable: keeps TP1 before EXIT
+        if send(text):
+            log_row(ts, name, tf, kind_ev, text)
+            state["sent_since_heartbeat"] = state.get("sent_since_heartbeat", 0) + 1
+
+    if upgraded:
+        send("TPC alerts updated: trades are now tracked one at a time per asset and timeframe "
+             "(no repeat signals), and the gold/silver spot gap is smoothed.\nTracking restarts from now.\n"
+             "Watching: " + ", ".join(ASSETS) + " on " + ", ".join(wanted))
 
     today_ist = datetime.fromtimestamp(now + IST, tz=timezone.utc)
     if today_ist.hour >= HEARTBEAT_HOUR_IST and state.get("last_heartbeat") != today_ist.strftime("%Y-%m-%d"):
+        open_lines = []
+        for key, ks in sorted(state["keys"].items()):
+            tr = ks.get("trade")
+            if not tr:
+                continue
+            name, tf = key.split("|")
+            if tr["filled"]:
+                open_lines.append(f"{name} {tf}: {'LONG' if tr['side'] > 0 else 'SHORT'} from {fmt(tr['entry'])}, "
+                                  f"stop {fmt(tr['stop'])}{' (BE)' if tr['done1'] else ''}, TP2 {fmt(tr['t2'])}")
+            else:
+                open_lines.append(f"{name} {tf}: {'BUY' if tr['side'] > 0 else 'SELL'} signal waiting to fill")
         msg = (f"TPC alerts running ({today_ist.strftime('%d %b')}).\n"
                f"Alerts since last check-in: {state.get('sent_since_heartbeat', 0)}\n"
-               + ("Open positions:\n" + "\n".join(open_positions) if open_positions else "No open positions.")
-               + "".join(f"\n{n} futures-spot gap now {g:+.2f} (subtract from futures levels for spot)"
-                         for n, g in gaps.items())
+               + ("Open positions:\n" + "\n".join(open_lines) if open_lines else "No open positions.")
+               + "".join(f"\n{n} futures-spot gap {g:+.2f} (subtract from futures levels for spot)" for n, g in gaps.items())
                + (f"\nData problems: {', '.join(errors)}" if errors else ""))
         if send(msg):
             state["last_heartbeat"] = today_ist.strftime("%Y-%m-%d")
