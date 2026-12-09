@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.008,
    0.104,
    0.166,
    -0.289,
@@ -12,10 +11,10 @@
    0.132,
    0.198,
    0.139,
-   0.042
+   0.042,
+   0.124
   ],
   "XAUUSD": [
-   15.21,
    18.09,
    23.08,
    26.29,
@@ -26,26 +25,27 @@
    32.92,
    31.33,
    31.62,
-   25.18
+   25.18,
+   14.85
   ]
  },
  "keys": {
   "BTCUSD|15m": {
    "day": 20796,
    "day_losses": 1,
-   "last_bar": 1796830200,
+   "last_bar": 1796831100,
    "trade": null
   },
   "BTCUSD|1h": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796824800,
+   "last_bar": 1796828400,
    "trade": null
   },
   "BTCUSD|5m": {
    "day": 20796,
    "day_losses": 2,
-   "last_bar": 1796831400,
+   "last_bar": 1796831700,
    "trade": null
   },
   "NIFTY|15m": {
@@ -87,7 +87,7 @@
   "XAGUSD|15m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796830200,
+   "last_bar": 1796831100,
    "trade": {
     "R": 0.6650009155273438,
     "done1": false,
@@ -106,47 +106,39 @@
   "XAGUSD|1h": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796824800,
+   "last_bar": 1796828400,
    "trade": null
   },
   "XAGUSD|5m": {
    "day": 20796,
    "day_losses": 2,
-   "last_bar": 1796831100,
-   "trade": null
+   "last_bar": 1796831400,
+   "trade": {
+    "filled": false,
+    "side": 1,
+    "signal_close": 46.209999084472656,
+    "sl": 45.9910199093963
+   }
   },
   "XAUUSD|15m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796830200,
+   "last_bar": 1796831100,
    "trade": null
   },
   "XAUUSD|1h": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796824800,
+   "last_bar": 1796828400,
    "trade": null
   },
   "XAUUSD|5m": {
    "day": 20796,
    "day_losses": 1,
-   "last_bar": 1796831100,
-   "trade": {
-    "R": 1.8457342225983666,
-    "done1": true,
-    "entry": 3813.699951171875,
-    "filled": true,
-    "opened": 1796830800,
-    "realized": 0.5,
-    "side": 1,
-    "signal_close": 3821.89990234375,
-    "sl": 3811.8542169492766,
-    "stop": 3813.8845245941347,
-    "t1": 3815.5456853944734,
-    "t2": 3816.4685525057725
-   }
+   "last_bar": 1796831400,
+   "trade": null
   }
  },
  "last_heartbeat": "2026-12-09",
- "sent_since_heartbeat": 29
+ "sent_since_heartbeat": 31
 }
