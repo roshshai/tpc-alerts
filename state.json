@@ -15,7 +15,6 @@
    0.089
   ],
   "XAUUSD": [
-   27.66,
    33.74,
    23.24,
    17.73,
@@ -26,14 +25,15 @@
    20.14,
    24.17,
    21.7,
-   23.93
+   23.93,
+   25.41
   ]
  },
  "keys": {
   "BTCUSD|15m": {
    "day": 20796,
    "day_losses": 1,
-   "last_bar": 1796789700,
+   "last_bar": 1796790600,
    "trade": null
   },
   "BTCUSD|1h": {
@@ -45,13 +45,13 @@
   "BTCUSD|5m": {
    "day": 20796,
    "day_losses": 2,
-   "last_bar": 1796790900,
+   "last_bar": 1796791200,
    "trade": null
   },
   "NIFTY|15m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796789700,
+   "last_bar": 1796790600,
    "trade": {
     "R": 127.44921875,
     "done1": false,
@@ -68,39 +68,39 @@
    }
   },
   "NIFTY|1h": {
-   "day": 20795,
+   "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796723100,
+   "last_bar": 1796787900,
    "trade": null
   },
   "NIFTY|5m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796790900,
+   "last_bar": 1796791200,
    "trade": null
   },
   "SENSEX|15m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796789700,
+   "last_bar": 1796790600,
    "trade": null
   },
   "SENSEX|1h": {
-   "day": 20795,
+   "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796723100,
+   "last_bar": 1796787900,
    "trade": null
   },
   "SENSEX|5m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796790300,
+   "last_bar": 1796790600,
    "trade": null
   },
   "XAGUSD|15m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796789700,
+   "last_bar": 1796790600,
    "trade": null
   },
   "XAGUSD|1h": {
@@ -112,13 +112,13 @@
   "XAGUSD|5m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796790600,
+   "last_bar": 1796790900,
    "trade": null
   },
   "XAUUSD|15m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796789700,
+   "last_bar": 1796790600,
    "trade": null
   },
   "XAUUSD|1h": {
@@ -130,7 +130,7 @@
   "XAUUSD|5m": {
    "day": 20796,
    "day_losses": 0,
-   "last_bar": 1796790600,
+   "last_bar": 1796790900,
    "trade": null
   }
  },
