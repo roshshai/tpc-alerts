@@ -215,3 +215,4 @@ time_ist,asset,timeframe,event,details
 09 Dec 22:55 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) LONG | Closed at 50,768.58 by breakeven stop. | Trade result: +0.55R (before costs)"
 09 Dec 23:15 IST,BTCUSD,5m,SIGNAL,"BUY BTCUSD (5m · Active) | Entry ~50,784.43 | SL 50,389.22 | TP1 51,179.64 (1R, close 50%) | TP2 51,377.25 (1.5R) | Signal bar closed 09 Dec 23:15 IST"
 10 Dec 00:35 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) LONG | Closed at 50,389.22 by stop loss. | Trade result: -1.00R (before costs)"
+10 Dec 00:45 IST,XAGUSD,15m,EXIT,EXIT XAGUSD (15m · Intraday) LONG | Closed at 45.31 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAGUSD equivalent (futures +0.15 vs spot): | Closed at 45.17
