@@ -15,7 +15,6 @@
    -0.45
   ],
   "XAUUSD": [
-   14.7,
    -1.37,
    7.47,
    13.34,
@@ -26,7 +25,8 @@
    7.03,
    21.15,
    -2.15,
-   -17.73
+   -17.73,
+   17.45
   ]
  },
  "keys": {
@@ -45,7 +45,7 @@
   "BTCUSD|5m": {
    "day": 20797,
    "day_losses": 1,
-   "last_bar": 1796849100,
+   "last_bar": 1796849400,
    "trade": null
   },
   "NIFTY|15m": {
@@ -99,7 +99,7 @@
   "XAGUSD|5m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796848800,
+   "last_bar": 1796849100,
    "trade": null
   },
   "XAUUSD|15m": {
@@ -117,7 +117,7 @@
   "XAUUSD|5m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796848800,
+   "last_bar": 1796849100,
    "trade": null
   }
  },
