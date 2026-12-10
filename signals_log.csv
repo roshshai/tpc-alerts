@@ -232,3 +232,4 @@ time_ist,asset,timeframe,event,details
 10 Dec 14:30 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) SHORT | Closed at 47,521.90 by TP2 target. | Trade result: +1.25R (before costs)"
 10 Dec 15:00 IST,NIFTY,5m,SIGNAL,"SELL NIFTY (5m · Active) | Entry ~25,737.10 | SL 25,770.80 | TP1 25,703.40 (1R, close 50%) | TP2 25,686.55 (1.5R) | Signal bar closed 10 Dec 15:00 IST"
 10 Dec 14:55 IST,SENSEX,5m,SIGNAL,"SELL SENSEX (5m · Active) | Entry ~83,967.35 | SL 84,088.36 | TP1 83,846.34 (1R, close 50%) | TP2 83,785.84 (1.5R) | Signal bar closed 10 Dec 14:55 IST"
+10 Dec 15:15 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) SHORT | Closed at 25,739.20 by 15:15 square-off. | Trade result: -0.06R (before costs)"
