@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.581,
    0.745,
    0.45,
    0.068,
@@ -12,10 +11,10 @@
    -0.062,
    -0.172,
    0.173,
-   0.314
+   0.314,
+   0.13
   ],
   "XAUUSD": [
-   38.39,
    52.49,
    31.42,
    18.49,
@@ -26,7 +25,8 @@
    15.92,
    12.665,
    29.62,
-   32.37
+   32.37,
+   24.88
   ]
  },
  "guard": {
@@ -37,19 +37,24 @@
   "BTCUSD|15m": {
    "day": 20797,
    "day_losses": 2,
-   "last_bar": 1796916600,
-   "trade": null
+   "last_bar": 1796917500,
+   "trade": {
+    "filled": false,
+    "side": -1,
+    "signal_close": 47200.5703125,
+    "sl": 48638.359375
+   }
   },
   "BTCUSD|1h": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796911200,
+   "last_bar": 1796914800,
    "trade": null
   },
   "BTCUSD|5m": {
    "day": 20797,
    "day_losses": 2,
-   "last_bar": 1796917800,
+   "last_bar": 1796918100,
    "trade": {
     "R": 782.6484375,
     "done1": false,
@@ -104,7 +109,7 @@
   "XAGUSD|15m": {
    "day": 20797,
    "day_losses": 2,
-   "last_bar": 1796916600,
+   "last_bar": 1796917500,
    "trade": {
     "R": 2.06500244140625,
     "done1": false,
@@ -123,13 +128,13 @@
   "XAGUSD|1h": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796911200,
+   "last_bar": 1796914800,
    "trade": null
   },
   "XAGUSD|5m": {
    "day": 20797,
    "day_losses": 3,
-   "last_bar": 1796917500,
+   "last_bar": 1796917800,
    "trade": {
     "R": 1.0400009155273438,
     "done1": false,
@@ -148,19 +153,19 @@
   "XAUUSD|15m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796916600,
+   "last_bar": 1796917500,
    "trade": null
   },
   "XAUUSD|1h": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796911200,
+   "last_bar": 1796914800,
    "trade": null
   },
   "XAUUSD|5m": {
    "day": 20797,
    "day_losses": 1,
-   "last_bar": 1796917500,
+   "last_bar": 1796917800,
    "trade": {
     "R": 27.60009765625,
     "done1": false,
@@ -178,5 +183,5 @@
   }
  },
  "last_heartbeat": "2026-12-10",
- "sent_since_heartbeat": 37
+ "sent_since_heartbeat": 38
 }
