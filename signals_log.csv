@@ -219,3 +219,4 @@ time_ist,asset,timeframe,event,details
 10 Dec 04:30 IST,BTCUSD,15m,SIGNAL,"BUY BTCUSD (15m · Intraday) | Entry ~50,363.22 | SL 49,506.79 | TP1 51,219.65 (1R, close 50%) | TP2 52,076.08 (2R) | Signal bar closed 10 Dec 04:30 IST"
 10 Dec 07:00 IST,BTCUSD,15m,EXIT,"EXIT BTCUSD (15m · Intraday) LONG | Closed at 49,506.79 by stop loss. | Trade result: -1.00R (before costs)"
 10 Dec 12:50 IST,XAGUSD,5m,SIGNAL,"SELL XAGUSD (5m · Active) | Entry ~45.46 | SL 45.67 | TP1 45.24 (1R, close 50%) | TP2 45.13 (1.5R) | Signal bar closed 10 Dec 12:50 IST |  | Spot XAGUSD equivalent (futures +0.08 vs spot): | Entry ~ 45.37 | SL 45.59 | TP1 45.16 | TP2 45.05"
+10 Dec 13:30 IST,NIFTY,5m,SIGNAL,"SELL NIFTY (5m · Active) | Entry ~25,805.65 | SL 25,851.20 | TP1 25,760.10 (1R, close 50%) | TP2 25,737.33 (1.5R) | Signal bar closed 10 Dec 13:30 IST"

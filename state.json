@@ -33,25 +33,25 @@
   "BTCUSD|15m": {
    "day": 20797,
    "day_losses": 1,
-   "last_bar": 1796887800,
+   "last_bar": 1796888700,
    "trade": null
   },
   "BTCUSD|1h": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796882400,
+   "last_bar": 1796886000,
    "trade": null
   },
   "BTCUSD|5m": {
    "day": 20797,
    "day_losses": 1,
-   "last_bar": 1796889000,
+   "last_bar": 1796889300,
    "trade": null
   },
   "NIFTY|15m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796887800,
+   "last_bar": 1796888700,
    "trade": null
   },
   "NIFTY|1h": {
@@ -63,13 +63,18 @@
   "NIFTY|5m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796889000,
-   "trade": null
+   "last_bar": 1796889300,
+   "trade": {
+    "filled": false,
+    "side": -1,
+    "signal_close": 25805.650390625,
+    "sl": 25851.19921875
+   }
   },
   "SENSEX|15m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796887800,
+   "last_bar": 1796888700,
    "trade": null
   },
   "SENSEX|1h": {
@@ -81,25 +86,25 @@
   "SENSEX|5m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796888400,
+   "last_bar": 1796888700,
    "trade": null
   },
   "XAGUSD|15m": {
    "day": 20797,
    "day_losses": 1,
-   "last_bar": 1796887800,
+   "last_bar": 1796888700,
    "trade": null
   },
   "XAGUSD|1h": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796882400,
+   "last_bar": 1796886000,
    "trade": null
   },
   "XAGUSD|5m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796888700,
+   "last_bar": 1796889000,
    "trade": {
     "R": 0.1999969482421875,
     "done1": false,
@@ -118,22 +123,22 @@
   "XAUUSD|15m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796887800,
+   "last_bar": 1796888700,
    "trade": null
   },
   "XAUUSD|1h": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796882400,
+   "last_bar": 1796886000,
    "trade": null
   },
   "XAUUSD|5m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796888700,
+   "last_bar": 1796889000,
    "trade": null
   }
  },
  "last_heartbeat": "2026-12-10",
- "sent_since_heartbeat": 1
+ "sent_since_heartbeat": 2
 }
