@@ -60,6 +60,7 @@ IST = 19800          # IST offset in seconds
 STATE_FILE = "state.json"
 LOG_FILE = "signals_log.csv"
 HEARTBEAT_HOUR_IST = 9   # daily "still running" message after 09:00 IST
+CIRCUIT_BREAKER_R = 3.0  # no new TPC signals for the rest of the IST day after -3R in total
 
 
 # ───────────────────────────── Data ─────────────────────────────
@@ -68,7 +69,7 @@ def fetch(interval, period, symbols):
     for attempt in range(3):
         try:
             raw = yf.download(symbols, period=period, interval=interval, group_by="ticker",
-                              auto_adjust=False, progress=False, threads=True)
+                              auto_adjust=False, progress=False, threads=False)
             out = {}
             for s in symbols:
                 try:
@@ -396,7 +397,12 @@ def send(text):
             with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=20) as r:
                 return r.status == 200
         except Exception as e:
-            print(f"telegram attempt {attempt + 1} failed: {e}", file=sys.stderr)
+            detail = ""
+            try:
+                detail = " - " + e.read().decode()[:200]          # Telegram's own explanation
+            except Exception:
+                pass
+            print(f"telegram attempt {attempt + 1} failed: {e}{detail}", file=sys.stderr)
             time.sleep(3)
     return False
 
@@ -425,8 +431,35 @@ def log_row(ts, asset, tf, kind, text):
 
 # ───────────────────────────── Main ─────────────────────────────
 # ───────────────────────────── Spot conversion (gold / silver) ─────────────────────────────
-SPOT_API = {"XAUUSD": ("GC=F", "https://api.gold-api.com/price/XAU"),
-            "XAGUSD": ("SI=F", "https://api.gold-api.com/price/XAG")}
+SPOT_API = {"XAUUSD": ("GC=F", "XAU"), "XAGUSD": ("SI=F", "XAG")}
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36",
+      "Accept": "application/json"}
+
+
+def _get_json(url):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=10) as r:
+        return json.load(r)
+
+
+def spot_price(metal):
+    """Spot price for XAU or XAG, trying three free sources in turn. Returns None if all fail."""
+    sources = [
+        # Swissquote public quote feed: list of platforms, each with bid/ask
+        ("swissquote", f"https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/{metal}/USD",
+         lambda d: (d[0]["spreadProfilePrices"][0]["bid"] + d[0]["spreadProfilePrices"][0]["ask"]) / 2),
+        ("gold-api", f"https://api.gold-api.com/price/{metal}", lambda d: d["price"]),
+        ("goldprice.org", "https://data-asg.goldprice.org/dbXRates/USD",
+         lambda d: d["items"][0]["xauPrice" if metal == "XAU" else "xagPrice"]),
+    ]
+    for name, url, pick in sources:
+        try:
+            v = float(pick(_get_json(url)))
+            if v > 0:
+                return v
+        except Exception as e:
+            print(f"spot {metal} via {name} failed: {e}", file=sys.stderr)
+    return None
 
 
 def spot_gaps():
@@ -434,16 +467,16 @@ def spot_gaps():
     gaps = {}
     try:
         fut = yf.download([f for f, _ in SPOT_API.values()], period="1d", interval="1m",
-                          group_by="ticker", auto_adjust=False, progress=False)
+                          group_by="ticker", auto_adjust=False, progress=False, threads=False)
     except Exception as e:
         print(f"futures quote failed: {e}", file=sys.stderr)
         return gaps
-    for name, (fsym, url) in SPOT_API.items():
+    for name, (fsym, metal) in SPOT_API.items():
         try:
             f_last = float(fut[fsym]["Close"].dropna().iloc[-1])
-            req = urllib.request.Request(url, headers={"User-Agent": "tpc-alerts"})
-            with urllib.request.urlopen(req, timeout=10) as r:
-                spot = float(json.load(r)["price"])
+            spot = spot_price(metal)
+            if spot is None:
+                continue                          # keep using the saved gap readings
             gap = f_last - spot
             if abs(gap) < 0.03 * spot:            # sanity check: ignore obviously bad quotes
                 gaps[name] = gap
@@ -474,7 +507,7 @@ def spot_block(name, levels, gaps):
     return (f"\n\nSpot {name} equivalent (futures {g:+.2f} vs spot):\n{lines}")
 
 
-def manage(name, kind, tf, d, ks, now, gaps, outbox):
+def manage(name, kind, tf, d, ks, now, gaps, outbox, guard=None, today=None):
     """Stateful trade tracking for one asset/timeframe. ks = this key's saved state (modified in place)."""
     _, _, bar_sec, mode, _ = TIMEFRAMES[tf]
     _, _, _, _, tp2_r, max_dl, _, _ = MODES[mode]
@@ -535,10 +568,13 @@ def manage(name, kind, tf, d, ks, now, gaps, outbox):
                 r = tr["realized"] + rem * side * (exit_px - entry) / R
                 if r < -0.5:
                     ks["day_losses"] = ks.get("day_losses", 0) + 1
+                if guard is not None and day == today:
+                    guard["r"] = guard.get("r", 0.0) + r
                 emit(close_ts, "EXIT", f"EXIT {tag} {'LONG' if side > 0 else 'SHORT'}\nClosed at {fmt(exit_px)} by {why}.\n"
                      f"Trade result: {r:+.2f}R (before costs)", {"Closed at": exit_px})
                 ks["trade"] = tr = None
-        if tr is None and i in sigs and ks.get("day_losses", 0) < max_dl:
+        paused = guard is not None and day == today and guard.get("r", 0.0) <= -CIRCUIT_BREAKER_R
+        if tr is None and i in sigs and ks.get("day_losses", 0) < max_dl and not paused:
             side, C, sl = sigs[i]
             r_ = side * (C - sl)
             ks["trade"] = {"side": side, "sl": float(sl), "filled": False, "signal_close": float(C)}
@@ -560,6 +596,11 @@ def main():
     wanted = [x.strip() for x in os.environ.get("TIMEFRAMES", "5m,15m,1h").split(",") if x.strip() in TIMEFRAMES]
     gaps = smooth_gaps(state, spot_gaps())
     errors, outbox = [], []
+    today = (now + IST) // 86400
+    guard = state.setdefault("guard", {})
+    if guard.get("day") != today:
+        guard.clear()
+        guard["day"] = today
 
     for tf in wanted:
         interval, period, bar_sec, _, _ = TIMEFRAMES[tf]
@@ -571,7 +612,7 @@ def main():
                 continue
             try:
                 manage(name, kind, tf, to_arrays(data[sym], bar_sec, now),
-                       state["keys"].setdefault(key, {}), now, gaps, outbox)
+                       state["keys"].setdefault(key, {}), now, gaps, outbox, guard, today)
             except Exception as e:
                 print(f"{key} failed: {e}", file=sys.stderr)
                 errors.append(key)
@@ -580,6 +621,11 @@ def main():
         if send(text):
             log_row(ts, name, tf, kind_ev, text)
             state["sent_since_heartbeat"] = state.get("sent_since_heartbeat", 0) + 1
+
+    if guard.get("r", 0.0) <= -CIRCUIT_BREAKER_R and not guard.get("notified"):
+        if send(f"TPC circuit breaker: today's result is {guard['r']:+.2f}R.\n"
+                "No new TPC signals until tomorrow (IST). Open trades are still tracked."):
+            guard["notified"] = True
 
     if upgraded:
         send("TPC alerts updated: trades are now tracked one at a time per asset and timeframe "
