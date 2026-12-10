@@ -33,7 +33,7 @@
   "BTCUSD|15m": {
    "day": 20797,
    "day_losses": 1,
-   "last_bar": 1796888700,
+   "last_bar": 1796889600,
    "trade": null
   },
   "BTCUSD|1h": {
@@ -45,13 +45,18 @@
   "BTCUSD|5m": {
    "day": 20797,
    "day_losses": 1,
-   "last_bar": 1796889900,
-   "trade": null
+   "last_bar": 1796890200,
+   "trade": {
+    "filled": false,
+    "side": -1,
+    "signal_close": 48138.83984375,
+    "sl": 48544.25
+   }
   },
   "NIFTY|15m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796888700,
+   "last_bar": 1796889600,
    "trade": null
   },
   "NIFTY|1h": {
@@ -63,7 +68,7 @@
   "NIFTY|5m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796889900,
+   "last_bar": 1796890200,
    "trade": {
     "R": 44.048828125,
     "done1": false,
@@ -82,7 +87,7 @@
   "SENSEX|15m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796888700,
+   "last_bar": 1796889600,
    "trade": null
   },
   "SENSEX|1h": {
@@ -94,14 +99,19 @@
   "SENSEX|5m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796889300,
+   "last_bar": 1796889600,
    "trade": null
   },
   "XAGUSD|15m": {
    "day": 20797,
    "day_losses": 1,
-   "last_bar": 1796888700,
-   "trade": null
+   "last_bar": 1796889600,
+   "trade": {
+    "filled": false,
+    "side": -1,
+    "signal_close": 45.29999923706055,
+    "sl": 45.66999816894531
+   }
   },
   "XAGUSD|1h": {
    "day": 20797,
@@ -112,7 +122,7 @@
   "XAGUSD|5m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796889600,
+   "last_bar": 1796889900,
    "trade": {
     "R": 0.1999969482421875,
     "done1": true,
@@ -131,7 +141,7 @@
   "XAUUSD|15m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796888700,
+   "last_bar": 1796889600,
    "trade": null
   },
   "XAUUSD|1h": {
@@ -143,10 +153,10 @@
   "XAUUSD|5m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796889600,
+   "last_bar": 1796889900,
    "trade": null
   }
  },
  "last_heartbeat": "2026-12-10",
- "sent_since_heartbeat": 3
+ "sent_since_heartbeat": 5
 }
