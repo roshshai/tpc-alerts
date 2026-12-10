@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.016,
    -0.069,
    -0.024,
    0.072,
@@ -12,10 +11,10 @@
    0.051,
    0.066,
    -0.0,
-   -0.11
+   -0.11,
+   0.05
   ],
   "XAUUSD": [
-   21.56,
    12.205,
    11.99,
    21.375,
@@ -26,31 +25,20 @@
    21.585,
    20.13,
    20.58,
-   14.065
+   14.065,
+   19.485
   ]
  },
  "guard": {
-  "day": 20797
+  "day": 20797,
+  "r": -1.0
  },
  "keys": {
   "BTCUSD|15m": {
    "day": 20797,
-   "day_losses": 1,
-   "last_bar": 1796906700,
-   "trade": {
-    "R": 345.55837745051394,
-    "done1": false,
-    "entry": 48143.328125,
-    "filled": true,
-    "opened": 1796903100,
-    "realized": 0.0,
-    "side": -1,
-    "signal_close": 48148.171875,
-    "sl": 48488.886502450514,
-    "stop": 48488.886502450514,
-    "t1": 47797.769747549486,
-    "t2": 47452.21137009897
-   }
+   "day_losses": 2,
+   "last_bar": 1796907600,
+   "trade": null
   },
   "BTCUSD|1h": {
    "day": 20797,
@@ -61,7 +49,7 @@
   "BTCUSD|5m": {
    "day": 20797,
    "day_losses": 2,
-   "last_bar": 1796907900,
+   "last_bar": 1796908200,
    "trade": null
   },
   "NIFTY|15m": {
@@ -103,7 +91,7 @@
   "XAGUSD|15m": {
    "day": 20797,
    "day_losses": 2,
-   "last_bar": 1796906700,
+   "last_bar": 1796907600,
    "trade": null
   },
   "XAGUSD|1h": {
@@ -115,13 +103,18 @@
   "XAGUSD|5m": {
    "day": 20797,
    "day_losses": 2,
-   "last_bar": 1796907600,
-   "trade": null
+   "last_bar": 1796907900,
+   "trade": {
+    "filled": false,
+    "side": 1,
+    "signal_close": 45.93000030517578,
+    "sl": 45.59000015258789
+   }
   },
   "XAUUSD|15m": {
    "day": 20797,
    "day_losses": 0,
-   "last_bar": 1796906700,
+   "last_bar": 1796907600,
    "trade": null
   },
   "XAUUSD|1h": {
@@ -133,7 +126,7 @@
   "XAUUSD|5m": {
    "day": 20797,
    "day_losses": 1,
-   "last_bar": 1796907600,
+   "last_bar": 1796907900,
    "trade": {
     "R": 13.736988531871248,
     "done1": false,
@@ -151,5 +144,5 @@
   }
  },
  "last_heartbeat": "2026-12-10",
- "sent_since_heartbeat": 25
+ "sent_since_heartbeat": 27
 }
