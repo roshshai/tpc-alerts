@@ -228,3 +228,4 @@ time_ist,asset,timeframe,event,details
 10 Dec 13:45 IST,XAGUSD,5m,SIGNAL,"SELL XAGUSD (5m · Active) | Entry ~45.12 | SL 45.46 | TP1 44.79 (1R, close 50%) | TP2 44.62 (1.5R) | Signal bar closed 10 Dec 13:45 IST |  | Spot XAGUSD equivalent (futures +0.08 vs spot): | Entry ~ 45.04 | SL 45.38 | TP1 44.71 | TP2 44.54"
 10 Dec 14:00 IST,NIFTY,5m,TP1,"TP1 HIT NIFTY (5m · Active) | 25,763.10 reached: 50% closed at +1R. | Stop moved to 25,802.75 (breakeven). | Runner target TP2 25,741.08"
 10 Dec 14:15 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) SHORT | Closed at 25,741.08 by TP2 target. | Trade result: +1.25R (before costs)"
+10 Dec 14:20 IST,BTCUSD,5m,TP1,"TP1 HIT BTCUSD (5m · Active) | 47,726.37 reached: 50% closed at +1R. | Stop moved to 48,094.41 (breakeven). | Runner target TP2 47,521.90"
