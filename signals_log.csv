@@ -250,3 +250,4 @@ time_ist,asset,timeframe,event,details
 10 Dec 19:00 IST,XAGUSD,5m,EXIT,EXIT XAGUSD (5m · Active) LONG | Closed at 46.27 by TP2 target. | Trade result: +1.25R (before costs) |  | Spot XAGUSD equivalent (futures +0.06 vs spot): | Closed at 46.21
 10 Dec 19:00 IST,XAGUSD,5m,SIGNAL,"BUY XAGUSD (5m · Active) | Entry ~46.31 | SL 45.59 | TP1 47.02 (1R, close 50%) | TP2 47.38 (1.5R) | Signal bar closed 10 Dec 19:00 IST |  | Spot XAGUSD equivalent (futures +0.06 vs spot): | Entry ~ 46.25 | SL 45.53 | TP1 46.96 | TP2 47.32"
 10 Dec 19:05 IST,XAUUSD,5m,EXIT,"EXIT XAUUSD (5m · Active) LONG | Closed at 3,809.27 by breakeven stop. | Trade result: +0.55R (before costs) |  | Spot XAUUSD equivalent (futures +20.35 vs spot): | Closed at 3,788.92"
+10 Dec 19:25 IST,XAGUSD,5m,EXIT,EXIT XAGUSD (5m · Active) LONG | Closed at 45.42 by stop loss. | Trade result: -1.25R (before costs) |  | Spot XAGUSD equivalent (futures +0.06 vs spot): | Closed at 45.36
