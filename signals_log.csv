@@ -242,3 +242,4 @@ time_ist,asset,timeframe,event,details
 10 Dec 16:40 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) SHORT | Closed at 47,984.92 by stop loss. | Trade result: -1.00R (before costs)"
 10 Dec 16:45 IST,XAGUSD,15m,EXIT,EXIT XAGUSD (15m · Intraday) SHORT | Closed at 45.67 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAGUSD equivalent (futures +0.08 vs spot): | Closed at 45.59
 10 Dec 17:15 IST,BTCUSD,15m,SIGNAL,"SELL BTCUSD (15m · Intraday) | Entry ~48,148.17 | SL 48,488.89 | TP1 47,807.46 (1R, close 50%) | TP2 47,466.74 (2R) | Signal bar closed 10 Dec 17:15 IST"
+10 Dec 17:50 IST,XAUUSD,5m,SIGNAL,"BUY XAUUSD (5m · Active) | Entry ~3,801.00 | SL 3,794.16 | TP1 3,807.84 (1R, close 50%) | TP2 3,811.26 (1.5R) | Signal bar closed 10 Dec 17:50 IST |  | Spot XAUUSD equivalent (futures +18.48 vs spot): | Entry ~ 3,782.53 | SL 3,775.69 | TP1 3,789.36 | TP2 3,792.78"
