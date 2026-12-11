@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.085,
    -0.021,
    0.179,
    0.239,
@@ -12,10 +11,10 @@
    0.158,
    0.166,
    0.013,
-   0.126
+   0.126,
+   0.043
   ],
   "XAUUSD": [
-   22.22,
    15.79,
    24.825,
    28.48,
@@ -26,7 +25,8 @@
    24.335,
    22.925,
    17.51,
-   22.835
+   22.835,
+   20.095
   ]
  },
  "guard": {
@@ -37,7 +37,7 @@
   "BTCUSD|15m": {
    "day": 20798,
    "day_losses": 0,
-   "last_bar": 1796968800,
+   "last_bar": 1796969700,
    "trade": {
     "R": 1444.09765625,
     "done1": false,
@@ -62,7 +62,7 @@
   "BTCUSD|5m": {
    "day": 20798,
    "day_losses": 0,
-   "last_bar": 1796970000,
+   "last_bar": 1796970300,
    "trade": {
     "R": 709.80078125,
     "done1": false,
@@ -81,7 +81,7 @@
   "NIFTY|15m": {
    "day": 20798,
    "day_losses": 0,
-   "last_bar": 1796968800,
+   "last_bar": 1796969700,
    "trade": {
     "R": 119.75,
     "done1": false,
@@ -106,13 +106,13 @@
   "NIFTY|5m": {
    "day": 20798,
    "day_losses": 1,
-   "last_bar": 1796970000,
+   "last_bar": 1796970300,
    "trade": null
   },
   "SENSEX|15m": {
    "day": 20798,
    "day_losses": 0,
-   "last_bar": 1796968800,
+   "last_bar": 1796969700,
    "trade": {
     "R": 273.546875,
     "done1": false,
@@ -137,7 +137,7 @@
   "SENSEX|5m": {
    "day": 20798,
    "day_losses": 0,
-   "last_bar": 1796969400,
+   "last_bar": 1796969700,
    "trade": {
     "R": 246.53143637908215,
     "done1": true,
@@ -156,7 +156,7 @@
   "XAGUSD|15m": {
    "day": 20798,
    "day_losses": 0,
-   "last_bar": 1796968800,
+   "last_bar": 1796969700,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -181,13 +181,13 @@
   "XAGUSD|5m": {
    "day": 20798,
    "day_losses": 0,
-   "last_bar": 1796969700,
+   "last_bar": 1796970000,
    "trade": null
   },
   "XAUUSD|15m": {
    "day": 20798,
    "day_losses": 0,
-   "last_bar": 1796968800,
+   "last_bar": 1796969700,
    "trade": null
   },
   "XAUUSD|1h": {
@@ -199,7 +199,7 @@
   "XAUUSD|5m": {
    "day": 20798,
    "day_losses": 0,
-   "last_bar": 1796969700,
+   "last_bar": 1796970000,
    "trade": null
   }
  },
