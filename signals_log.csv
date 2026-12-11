@@ -284,3 +284,4 @@ time_ist,asset,timeframe,event,details
 11 Dec 12:30 IST,NIFTY,15m,EXIT,"EXIT NIFTY (15m · Intraday) SHORT | Closed at 25,766.60 by stop loss. | Trade result: -1.00R (before costs)"
 11 Dec 12:25 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) SHORT | Closed at 83,970.55 by breakeven stop. | Trade result: +0.33R (before costs)"
 11 Dec 12:45 IST,SENSEX,15m,EXIT,"EXIT SENSEX (15m · Intraday) SHORT | Closed at 84,023.76 by stop loss. | Trade result: -1.20R (before costs)"
+11 Dec 14:50 IST,NIFTY,5m,SIGNAL,"BUY NIFTY (5m · Active) | Entry ~25,938.35 | SL 25,885.15 | TP1 25,991.55 (1R, close 50%) | TP2 26,018.15 (1.5R) | Signal bar closed 11 Dec 14:50 IST"
