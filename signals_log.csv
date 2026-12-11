@@ -271,3 +271,4 @@ time_ist,asset,timeframe,event,details
 11 Dec 08:35 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) SHORT | Closed at 46,615.09 by TP2 target. | Trade result: +1.25R (before costs)"
 11 Dec 08:35 IST,BTCUSD,5m,SIGNAL,"SELL BTCUSD (5m · Active) | Entry ~46,450.92 | SL 47,155.17 | TP1 45,746.67 (1R, close 50%) | TP2 45,394.55 (1.5R) | Signal bar closed 11 Dec 08:35 IST"
 11 Dec 10:05 IST,NIFTY,5m,SIGNAL,"SELL NIFTY (5m · Active) | Entry ~25,727.30 | SL 25,779.82 | TP1 25,674.78 (1R, close 50%) | TP2 25,648.52 (1.5R) | Signal bar closed 11 Dec 10:05 IST"
+11 Dec 10:05 IST,SENSEX,5m,SIGNAL,"SELL SENSEX (5m · Active) | Entry ~83,896.77 | SL 84,135.07 | TP1 83,658.48 (1R, close 50%) | TP2 83,539.33 (1.5R) | Signal bar closed 11 Dec 10:05 IST"
