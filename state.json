@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.09,
    0.113,
    0.15,
    0.066,
@@ -12,10 +11,10 @@
    0.013,
    0.097,
    0.135,
-   0.082
+   0.082,
+   0.017
   ],
   "XAUUSD": [
-   23.03,
    23.085,
    26.44,
    20.31,
@@ -26,7 +25,8 @@
    20.875,
    23.245,
    23.785,
-   22.315
+   22.315,
+   20.375
   ]
  },
  "guard": {
@@ -36,7 +36,7 @@
   "BTCUSD|15m": {
    "day": 20799,
    "day_losses": 0,
-   "last_bar": 1797021000,
+   "last_bar": 1797021900,
    "trade": {
     "R": 1444.09765625,
     "done1": true,
@@ -55,13 +55,18 @@
   "BTCUSD|1h": {
    "day": 20799,
    "day_losses": 0,
-   "last_bar": 1797015600,
-   "trade": null
+   "last_bar": 1797019200,
+   "trade": {
+    "filled": false,
+    "side": -1,
+    "signal_close": 46501.28125,
+    "sl": 47240.50273797188
+   }
   },
   "BTCUSD|5m": {
    "day": 20799,
    "day_losses": 0,
-   "last_bar": 1797022200,
+   "last_bar": 1797022500,
    "trade": {
     "R": 209.73046875,
     "done1": false,
@@ -116,7 +121,7 @@
   "XAGUSD|15m": {
    "day": 20799,
    "day_losses": 0,
-   "last_bar": 1797021000,
+   "last_bar": 1797021900,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -135,31 +140,31 @@
   "XAGUSD|1h": {
    "day": 20799,
    "day_losses": 0,
-   "last_bar": 1797015600,
+   "last_bar": 1797019200,
    "trade": null
   },
   "XAGUSD|5m": {
    "day": 20799,
    "day_losses": 0,
-   "last_bar": 1797021900,
+   "last_bar": 1797022200,
    "trade": null
   },
   "XAUUSD|15m": {
    "day": 20799,
    "day_losses": 0,
-   "last_bar": 1797021000,
+   "last_bar": 1797021900,
    "trade": null
   },
   "XAUUSD|1h": {
    "day": 20799,
    "day_losses": 0,
-   "last_bar": 1797015600,
+   "last_bar": 1797019200,
    "trade": null
   },
   "XAUUSD|5m": {
    "day": 20799,
    "day_losses": 0,
-   "last_bar": 1797021900,
+   "last_bar": 1797022200,
    "trade": {
     "R": 35.199951171875,
     "done1": false,
@@ -177,5 +182,5 @@
   }
  },
  "last_heartbeat": "2026-12-11",
- "sent_since_heartbeat": 29
+ "sent_since_heartbeat": 30
 }

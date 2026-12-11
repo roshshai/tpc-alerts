@@ -299,3 +299,4 @@ time_ist,asset,timeframe,event,details
 11 Dec 21:15 IST,BTCUSD,5m,SIGNAL,"SELL BTCUSD (5m · Active) | Entry ~46,326.18 | SL 46,621.03 | TP1 46,031.32 (1R, close 50%) | TP2 45,883.90 (1.5R) | Signal bar closed 11 Dec 21:15 IST"
 11 Dec 21:25 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) SHORT | Closed at 46,621.03 by stop loss. | Trade result: -1.00R (before costs)"
 12 Dec 01:45 IST,BTCUSD,5m,SIGNAL,"SELL BTCUSD (5m · Active) | Entry ~46,480.33 | SL 46,719.72 | TP1 46,240.94 (1R, close 50%) | TP2 46,121.24 (1.5R) | Signal bar closed 12 Dec 01:45 IST"
+12 Dec 02:30 IST,BTCUSD,1h,SIGNAL,"SELL BTCUSD (1h · Standard) | Entry ~46,501.28 | SL 47,240.50 | TP1 45,762.06 (1R, close 50%) | TP2 44,653.23 (2.5R) | Signal bar closed 12 Dec 02:30 IST"
