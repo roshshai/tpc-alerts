@@ -290,3 +290,6 @@ time_ist,asset,timeframe,event,details
 11 Dec 15:15 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) LONG | Closed at 25,909.75 by 15:15 square-off. | Trade result: -0.54R (before costs)"
 11 Dec 15:10 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) LONG | Closed at 84,532.23 by breakeven stop. | Trade result: +0.40R (before costs)"
 11 Dec 20:05 IST,XAGUSD,5m,SIGNAL,"SELL XAGUSD (5m · Active) | Entry ~43.62 | SL 43.88 | TP1 43.36 (1R, close 50%) | TP2 43.23 (1.5R) | Signal bar closed 11 Dec 20:05 IST |  | Spot XAGUSD equivalent (futures +0.21 vs spot): | Entry ~ 43.41 | SL 43.67 | TP1 43.15 | TP2 43.02"
+11 Dec 20:25 IST,XAGUSD,5m,TP1,TP1 HIT XAGUSD (5m · Active) | 43.17 reached: 50% closed at +1R. | Stop moved to 43.48 (breakeven). | Runner target TP2 42.99 |  | Spot XAGUSD equivalent (futures +0.26 vs spot): | TP1 hit 42.91 | New stop 43.23 | TP2 42.73
+11 Dec 20:30 IST,BTCUSD,5m,TP1,"TP1 HIT BTCUSD (5m · Active) | 45,735.57 reached: 50% closed at +1R. | Stop moved to 46,374.39 (breakeven). | Runner target TP2 45,380.67"
+11 Dec 20:30 IST,BTCUSD,15m,TP1,"TP1 HIT BTCUSD (15m · Intraday) | 45,750.16 reached: 50% closed at +1R. | Stop moved to 47,049.85 (breakeven). | Runner target TP2 44,306.07"
