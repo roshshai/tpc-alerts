@@ -289,3 +289,4 @@ time_ist,asset,timeframe,event,details
 11 Dec 14:55 IST,SENSEX,5m,TP1,"TP1 HIT SENSEX (5m · Active) | 84,638.19 reached: 50% closed at +1R. | Stop moved to 84,559.33 (breakeven). | Runner target TP2 84,682.00"
 11 Dec 15:15 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) LONG | Closed at 25,909.75 by 15:15 square-off. | Trade result: -0.54R (before costs)"
 11 Dec 15:10 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) LONG | Closed at 84,532.23 by breakeven stop. | Trade result: +0.40R (before costs)"
+11 Dec 20:05 IST,XAGUSD,5m,SIGNAL,"SELL XAGUSD (5m · Active) | Entry ~43.62 | SL 43.88 | TP1 43.36 (1R, close 50%) | TP2 43.23 (1.5R) | Signal bar closed 11 Dec 20:05 IST |  | Spot XAGUSD equivalent (futures +0.21 vs spot): | Entry ~ 43.41 | SL 43.67 | TP1 43.15 | TP2 43.02"
