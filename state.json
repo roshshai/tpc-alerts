@@ -61,7 +61,7 @@
   "BTCUSD|5m": {
    "day": 20800,
    "day_losses": 0,
-   "last_bar": 1797111600,
+   "last_bar": 1797111900,
    "trade": {
     "R": 123.09765625,
     "done1": true,
