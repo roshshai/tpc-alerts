@@ -61,12 +61,20 @@
   "BTCUSD|5m": {
    "day": 20800,
    "day_losses": 0,
-   "last_bar": 1797110700,
+   "last_bar": 1797111000,
    "trade": {
-    "filled": false,
+    "R": 123.09765625,
+    "done1": false,
+    "entry": 47919.98828125,
+    "filled": true,
+    "opened": 1797111000,
+    "realized": 0.0,
     "side": 1,
     "signal_close": 47919.98828125,
-    "sl": 47796.890625
+    "sl": 47796.890625,
+    "stop": 47796.890625,
+    "t1": 48043.0859375,
+    "t2": 48104.634765625
    }
   },
   "NIFTY|15m": {
