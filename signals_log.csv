@@ -305,3 +305,4 @@ time_ist,asset,timeframe,event,details
 12 Dec 05:45 IST,BTCUSD,15m,EXIT,"EXIT BTCUSD (15m · Intraday) SHORT | Closed at 47,049.85 by breakeven stop. | Trade result: +0.55R (before costs)"
 12 Dec 06:30 IST,BTCUSD,1h,EXIT,"EXIT BTCUSD (1h · Standard) SHORT | Closed at 47,240.50 by stop loss. | Trade result: -1.00R (before costs)"
 12 Dec 07:35 IST,BTCUSD,5m,SIGNAL,"BUY BTCUSD (5m · Active) | Entry ~47,539.73 | SL 47,296.29 | TP1 47,783.17 (1R, close 50%) | TP2 47,904.89 (1.5R) | Signal bar closed 12 Dec 07:35 IST"
+12 Dec 12:00 IST,BTCUSD,15m,SIGNAL,"BUY BTCUSD (15m · Intraday) | Entry ~47,571.72 | SL 47,360.69 | TP1 47,782.74 (1R, close 50%) | TP2 47,993.77 (2R) | Signal bar closed 12 Dec 12:00 IST"
