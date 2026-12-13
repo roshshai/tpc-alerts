@@ -30,7 +30,8 @@
   ]
  },
  "guard": {
-  "day": 20801
+  "day": 20801,
+  "r": -1.0
  },
  "keys": {
   "BTCUSD|15m": {
@@ -47,22 +48,9 @@
   },
   "BTCUSD|5m": {
    "day": 20801,
-   "day_losses": 0,
-   "last_bar": 1797198000,
-   "trade": {
-    "R": 113.37965093285311,
-    "done1": false,
-    "entry": 47938.2109375,
-    "filled": true,
-    "opened": 1797190200,
-    "realized": 0.0,
-    "side": 1,
-    "signal_close": 47925.4296875,
-    "sl": 47824.83128656715,
-    "stop": 47824.83128656715,
-    "t1": 48051.59058843285,
-    "t2": 48108.28041389928
-   }
+   "day_losses": 1,
+   "last_bar": 1797198300,
+   "trade": null
   },
   "NIFTY|15m": {
    "day": 20798,
@@ -151,5 +139,5 @@
   }
  },
  "last_heartbeat": "2026-12-13",
- "sent_since_heartbeat": 16
+ "sent_since_heartbeat": 17
 }
