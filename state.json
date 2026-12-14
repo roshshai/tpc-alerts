@@ -4,7 +4,6 @@
    -0.16,
    -0.16,
    -0.16,
-   -0.16,
    0.009,
    0.043,
    0.054,
@@ -12,10 +11,10 @@
    0.109,
    0.093,
    0.105,
-   0.006
+   0.006,
+   0.077
   ],
   "XAUUSD": [
-   14.42,
    14.42,
    14.42,
    14.42,
@@ -26,7 +25,8 @@
    21.185,
    23.88,
    25.25,
-   17.83
+   17.83,
+   18.5
   ]
  },
  "guard": {
@@ -91,7 +91,7 @@
   "XAGUSD|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797204600,
+   "last_bar": 1797205500,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -108,33 +108,33 @@
    }
   },
   "XAGUSD|1h": {
-   "day": 20799,
+   "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797022800,
+   "last_bar": 1797202800,
    "trade": null
   },
   "XAGUSD|5m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797205500,
+   "last_bar": 1797205800,
    "trade": null
   },
   "XAUUSD|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797204600,
+   "last_bar": 1797205500,
    "trade": null
   },
   "XAUUSD|1h": {
-   "day": 20799,
+   "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797022800,
+   "last_bar": 1797202800,
    "trade": null
   },
   "XAUUSD|5m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797205500,
+   "last_bar": 1797205800,
    "trade": null
   }
  },
