@@ -363,3 +363,4 @@ time_ist,asset,timeframe,event,details
 14 Dec 08:50 IST,BTCUSD,5m,SIGNAL,"SELL BTCUSD (5m · Active) | Entry ~47,486.31 | SL 47,838.79 | TP1 47,133.83 (1R, close 50%) | TP2 46,957.59 (1.5R) | Signal bar closed 14 Dec 08:50 IST"
 14 Dec 10:10 IST,NIFTY,5m,SIGNAL,"BUY NIFTY (5m · Active) | Entry ~25,916.80 | SL 25,869.69 | TP1 25,963.91 (1R, close 50%) | TP2 25,987.47 (1.5R) | Signal bar closed 14 Dec 10:10 IST"
 14 Dec 10:15 IST,SENSEX,5m,SIGNAL,"BUY SENSEX (5m · Active) | Entry ~84,527.73 | SL 84,325.93 | TP1 84,729.52 (1R, close 50%) | TP2 84,830.42 (1.5R) | Signal bar closed 14 Dec 10:15 IST"
+14 Dec 11:35 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) LONG | Closed at 25,869.69 by stop loss. | Trade result: -1.00R (before costs)"
