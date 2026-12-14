@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.081,
    0.058,
    0.095,
    0.126,
@@ -12,10 +11,10 @@
    0.004,
    -0.025,
    0.019,
-   0.11
+   0.11,
+   0.106
   ],
   "XAUUSD": [
-   20.275,
    19.315,
    21.145,
    24.055,
@@ -26,7 +25,8 @@
    22.655,
    20.59,
    19.3,
-   22.755
+   22.755,
+   19.575
   ]
  },
  "guard": {
@@ -37,7 +37,7 @@
   "BTCUSD|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797238800,
+   "last_bar": 1797239700,
    "trade": {
     "R": 829.46875,
     "done1": false,
@@ -62,7 +62,7 @@
   "BTCUSD|5m": {
    "day": 20801,
    "day_losses": 2,
-   "last_bar": 1797240000,
+   "last_bar": 1797240300,
    "trade": {
     "R": 511.37890625,
     "done1": false,
@@ -81,7 +81,7 @@
   "NIFTY|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797238800,
+   "last_bar": 1797239700,
    "trade": {
     "R": 74.099609375,
     "done1": false,
@@ -106,13 +106,13 @@
   "NIFTY|5m": {
    "day": 20801,
    "day_losses": 1,
-   "last_bar": 1797240000,
+   "last_bar": 1797240300,
    "trade": null
   },
   "SENSEX|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797238800,
+   "last_bar": 1797239700,
    "trade": null
   },
   "SENSEX|1h": {
@@ -124,7 +124,7 @@
   "SENSEX|5m": {
    "day": 20801,
    "day_losses": 1,
-   "last_bar": 1797239400,
+   "last_bar": 1797239700,
    "trade": {
     "R": 135.40979806533142,
     "done1": false,
@@ -143,7 +143,7 @@
   "XAGUSD|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797238800,
+   "last_bar": 1797239700,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -168,13 +168,13 @@
   "XAGUSD|5m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797239700,
+   "last_bar": 1797240000,
    "trade": null
   },
   "XAUUSD|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797238800,
+   "last_bar": 1797239700,
    "trade": {
     "R": 21.39990234375,
     "done1": false,
@@ -199,7 +199,7 @@
   "XAUUSD|5m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797239700,
+   "last_bar": 1797240000,
    "trade": {
     "R": 9.900146484375,
     "done1": true,
