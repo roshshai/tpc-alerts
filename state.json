@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.114,
    0.193,
    0.165,
    0.143,
@@ -12,10 +11,10 @@
    0.076,
    0.216,
    0.162,
-   0.047
+   0.047,
+   0.027
   ],
   "XAUUSD": [
-   24.75,
    24.18,
    21.895,
    24.125,
@@ -26,7 +25,8 @@
    22.105,
    27.235,
    21.675,
-   20.545
+   20.545,
+   20.175
   ]
  },
  "guard": {
@@ -37,7 +37,7 @@
   "BTCUSD|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797228000,
+   "last_bar": 1797228900,
    "trade": {
     "R": 829.46875,
     "done1": false,
@@ -62,7 +62,7 @@
   "BTCUSD|5m": {
    "day": 20801,
    "day_losses": 2,
-   "last_bar": 1797229200,
+   "last_bar": 1797229500,
    "trade": {
     "R": 375.01953125,
     "done1": false,
@@ -81,7 +81,7 @@
   "NIFTY|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797228000,
+   "last_bar": 1797228900,
    "trade": null
   },
   "NIFTY|1h": {
@@ -93,13 +93,13 @@
   "NIFTY|5m": {
    "day": 20801,
    "day_losses": 1,
-   "last_bar": 1797229200,
+   "last_bar": 1797229500,
    "trade": null
   },
   "SENSEX|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797228000,
+   "last_bar": 1797228900,
    "trade": null
   },
   "SENSEX|1h": {
@@ -111,7 +111,7 @@
   "SENSEX|5m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797228600,
+   "last_bar": 1797228900,
    "trade": {
     "R": 193.34833537322993,
     "done1": false,
@@ -130,7 +130,7 @@
   "XAGUSD|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797228000,
+   "last_bar": 1797228900,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -155,13 +155,13 @@
   "XAGUSD|5m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797228900,
+   "last_bar": 1797229200,
    "trade": null
   },
   "XAUUSD|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797228000,
+   "last_bar": 1797228900,
    "trade": null
   },
   "XAUUSD|1h": {
@@ -173,7 +173,7 @@
   "XAUUSD|5m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797228900,
+   "last_bar": 1797229200,
    "trade": null
   }
  },
