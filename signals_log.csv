@@ -364,3 +364,4 @@ time_ist,asset,timeframe,event,details
 14 Dec 10:10 IST,NIFTY,5m,SIGNAL,"BUY NIFTY (5m · Active) | Entry ~25,916.80 | SL 25,869.69 | TP1 25,963.91 (1R, close 50%) | TP2 25,987.47 (1.5R) | Signal bar closed 14 Dec 10:10 IST"
 14 Dec 10:15 IST,SENSEX,5m,SIGNAL,"BUY SENSEX (5m · Active) | Entry ~84,527.73 | SL 84,325.93 | TP1 84,729.52 (1R, close 50%) | TP2 84,830.42 (1.5R) | Signal bar closed 14 Dec 10:15 IST"
 14 Dec 11:35 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) LONG | Closed at 25,869.69 by stop loss. | Trade result: -1.00R (before costs)"
+14 Dec 12:05 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) LONG | Closed at 84,299.08 by stop loss. | Trade result: -1.14R (before costs)"
