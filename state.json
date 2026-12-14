@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.027,
    0.078,
    0.055,
    0.105,
@@ -12,10 +11,10 @@
    -0.066,
    0.11,
    0.208,
-   0.235
+   0.235,
+   0.209
   ],
   "XAUUSD": [
-   20.175,
    20.395,
    20.63,
    20.825,
@@ -26,18 +25,19 @@
    15.93,
    21.725,
    25.205,
-   28.46
+   28.46,
+   28.755
   ]
  },
  "guard": {
   "day": 20801,
-  "r": -2.8888933066060845
+  "r": -1.6388933066060347
  },
  "keys": {
   "BTCUSD|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797231600,
+   "last_bar": 1797232500,
    "trade": {
     "R": 829.46875,
     "done1": false,
@@ -62,7 +62,7 @@
   "BTCUSD|5m": {
    "day": 20801,
    "day_losses": 2,
-   "last_bar": 1797232800,
+   "last_bar": 1797233100,
    "trade": {
     "R": 375.01953125,
     "done1": false,
@@ -81,7 +81,7 @@
   "NIFTY|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797231600,
+   "last_bar": 1797232500,
    "trade": null
   },
   "NIFTY|1h": {
@@ -93,13 +93,13 @@
   "NIFTY|5m": {
    "day": 20801,
    "day_losses": 1,
-   "last_bar": 1797232800,
+   "last_bar": 1797233100,
    "trade": null
   },
   "SENSEX|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797231600,
+   "last_bar": 1797232500,
    "trade": null
   },
   "SENSEX|1h": {
@@ -111,13 +111,13 @@
   "SENSEX|5m": {
    "day": 20801,
    "day_losses": 1,
-   "last_bar": 1797232200,
+   "last_bar": 1797232500,
    "trade": null
   },
   "XAGUSD|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797231600,
+   "last_bar": 1797232500,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -142,26 +142,18 @@
   "XAGUSD|5m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797232500,
+   "last_bar": 1797232800,
    "trade": {
-    "R": 0.03561590666195258,
-    "done1": false,
-    "entry": 43.439998626708984,
-    "filled": true,
-    "opened": 1797231900,
-    "realized": 0.0,
+    "filled": false,
     "side": -1,
-    "signal_close": 43.314998626708984,
-    "sl": 43.47561453337094,
-    "stop": 43.47561453337094,
-    "t1": 43.40438272004703,
-    "t2": 43.38657476671605
+    "signal_close": 43.32500076293945,
+    "sl": 43.48500061035156
    }
   },
   "XAUUSD|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797231600,
+   "last_bar": 1797232500,
    "trade": null
   },
   "XAUUSD|1h": {
@@ -173,10 +165,10 @@
   "XAUUSD|5m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797232500,
+   "last_bar": 1797232800,
    "trade": null
   }
  },
  "last_heartbeat": "2026-12-14",
- "sent_since_heartbeat": 5
+ "sent_since_heartbeat": 8
 }
