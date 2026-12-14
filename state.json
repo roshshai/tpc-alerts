@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.046,
    0.053,
    0.154,
    0.222,
@@ -12,10 +11,10 @@
    0.223,
    0.081,
    0.058,
-   0.095
+   0.095,
+   0.126
   ],
   "XAUUSD": [
-   18.83,
    22.705,
    22.465,
    24.14,
@@ -26,7 +25,8 @@
    24.47,
    20.275,
    19.315,
-   21.145
+   21.145,
+   24.055
   ]
  },
  "guard": {
@@ -37,7 +37,7 @@
   "BTCUSD|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797236100,
+   "last_bar": 1797237000,
    "trade": {
     "R": 829.46875,
     "done1": false,
@@ -62,18 +62,26 @@
   "BTCUSD|5m": {
    "day": 20801,
    "day_losses": 2,
-   "last_bar": 1797237300,
+   "last_bar": 1797237600,
    "trade": {
-    "filled": false,
+    "R": 511.37890625,
+    "done1": false,
+    "entry": 46859.94921875,
+    "filled": true,
+    "opened": 1797237600,
+    "realized": 0.0,
     "side": -1,
     "signal_close": 46845.859375,
-    "sl": 47371.328125
+    "sl": 47371.328125,
+    "stop": 47371.328125,
+    "t1": 46348.5703125,
+    "t2": 46092.880859375
    }
   },
   "NIFTY|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797236100,
+   "last_bar": 1797237000,
    "trade": {
     "R": 74.099609375,
     "done1": false,
@@ -92,31 +100,31 @@
   "NIFTY|1h": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797230700,
+   "last_bar": 1797234300,
    "trade": null
   },
   "NIFTY|5m": {
    "day": 20801,
    "day_losses": 1,
-   "last_bar": 1797237300,
+   "last_bar": 1797237600,
    "trade": null
   },
   "SENSEX|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797236100,
+   "last_bar": 1797237000,
    "trade": null
   },
   "SENSEX|1h": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797230700,
+   "last_bar": 1797234300,
    "trade": null
   },
   "SENSEX|5m": {
    "day": 20801,
    "day_losses": 1,
-   "last_bar": 1797236700,
+   "last_bar": 1797237000,
    "trade": {
     "R": 135.40979806533142,
     "done1": false,
@@ -135,7 +143,7 @@
   "XAGUSD|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797236100,
+   "last_bar": 1797237000,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -160,13 +168,13 @@
   "XAGUSD|5m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797237000,
+   "last_bar": 1797237300,
    "trade": null
   },
   "XAUUSD|15m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797236100,
+   "last_bar": 1797237000,
    "trade": {
     "R": 21.39990234375,
     "done1": false,
@@ -191,7 +199,7 @@
   "XAUUSD|5m": {
    "day": 20801,
    "day_losses": 0,
-   "last_bar": 1797237000,
+   "last_bar": 1797237300,
    "trade": {
     "R": 9.900146484375,
     "done1": true,
