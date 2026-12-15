@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.324,
    0.231,
    0.017,
    0.166,
@@ -12,10 +11,10 @@
    0.147,
    0.09,
    -0.253,
-   -0.073
+   -0.073,
+   0.481
   ],
   "XAUUSD": [
-   32.93,
    27.61,
    15.265,
    18.12,
@@ -26,7 +25,8 @@
    22.585,
    26.17,
    8.23,
-   11.74
+   11.74,
+   27.37
   ]
  },
  "guard": {
@@ -37,20 +37,30 @@
   "BTCUSD|15m": {
    "day": 20802,
    "day_losses": 0,
-   "last_bar": 1797345000,
+   "last_bar": 1797345900,
    "trade": null
   },
   "BTCUSD|1h": {
    "day": 20802,
    "day_losses": 0,
-   "last_bar": 1797339600,
-   "trade": null
+   "last_bar": 1797343200,
+   "trade": {
+    "filled": false,
+    "side": -1,
+    "signal_close": 45021.51953125,
+    "sl": 46093.21875
+   }
   },
   "BTCUSD|5m": {
    "day": 20802,
    "day_losses": 1,
-   "last_bar": 1797346200,
-   "trade": null
+   "last_bar": 1797346500,
+   "trade": {
+    "filled": false,
+    "side": -1,
+    "signal_close": 45021.51953125,
+    "sl": 45346.80859375
+   }
   },
   "NIFTY|15m": {
    "day": 20802,
@@ -91,7 +101,7 @@
   "XAGUSD|15m": {
    "day": 20802,
    "day_losses": 0,
-   "last_bar": 1797345000,
+   "last_bar": 1797345900,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -110,34 +120,34 @@
   "XAGUSD|1h": {
    "day": 20802,
    "day_losses": 0,
-   "last_bar": 1797339600,
+   "last_bar": 1797343200,
    "trade": null
   },
   "XAGUSD|5m": {
    "day": 20802,
    "day_losses": 0,
-   "last_bar": 1797345900,
+   "last_bar": 1797346200,
    "trade": null
   },
   "XAUUSD|15m": {
    "day": 20802,
    "day_losses": 1,
-   "last_bar": 1797345000,
+   "last_bar": 1797345900,
    "trade": null
   },
   "XAUUSD|1h": {
    "day": 20802,
    "day_losses": 0,
-   "last_bar": 1797339600,
+   "last_bar": 1797343200,
    "trade": null
   },
   "XAUUSD|5m": {
    "day": 20802,
    "day_losses": 3,
-   "last_bar": 1797345900,
+   "last_bar": 1797346200,
    "trade": null
   }
  },
  "last_heartbeat": "2026-12-15",
- "sent_since_heartbeat": 31
+ "sent_since_heartbeat": 33
 }

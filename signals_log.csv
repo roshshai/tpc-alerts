@@ -439,3 +439,5 @@ time_ist,asset,timeframe,event,details
 15 Dec 15:30 IST,XAUUSD,15m,SIGNAL,"BUY XAUUSD (15m · Intraday) | Entry ~3,727.00 | SL 3,717.07 | TP1 3,736.93 (1R, close 50%) | TP2 3,746.87 (2R) | Signal bar closed 15 Dec 15:30 IST |  | Spot XAUUSD equivalent (futures +21.11 vs spot): | Entry ~ 3,705.89 | SL 3,695.96 | TP1 3,715.83 | TP2 3,725.76"
 15 Dec 17:00 IST,XAUUSD,5m,EXIT,"EXIT XAUUSD (5m · Active) LONG | Closed at 3,717.63 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAUUSD equivalent (futures +23.26 vs spot): | Closed at 3,694.37"
 15 Dec 17:15 IST,XAUUSD,15m,EXIT,"EXIT XAUUSD (15m · Intraday) LONG | Closed at 3,715.60 by stop loss. | Trade result: -1.16R (before costs) |  | Spot XAUUSD equivalent (futures +23.26 vs spot): | Closed at 3,692.34"
+15 Dec 20:30 IST,BTCUSD,5m,SIGNAL,"SELL BTCUSD (5m · Active) | Entry ~45,021.52 | SL 45,346.81 | TP1 44,696.23 (1R, close 50%) | TP2 44,533.59 (1.5R) | Signal bar closed 15 Dec 20:30 IST"
+15 Dec 20:30 IST,BTCUSD,1h,SIGNAL,"SELL BTCUSD (1h · Standard) | Entry ~45,021.52 | SL 46,093.22 | TP1 43,949.82 (1R, close 50%) | TP2 42,342.27 (2.5R) | Signal bar closed 15 Dec 20:30 IST"
