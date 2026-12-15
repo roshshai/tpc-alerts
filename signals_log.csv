@@ -420,3 +420,4 @@ time_ist,asset,timeframe,event,details
 15 Dec 13:25 IST,BTCUSD,5m,SIGNAL,"SELL BTCUSD (5m · Active) | Entry ~44,175.04 | SL 44,393.67 | TP1 43,956.41 (1R, close 50%) | TP2 43,847.09 (1.5R) | Signal bar closed 15 Dec 13:25 IST"
 15 Dec 13:20 IST,SENSEX,5m,SIGNAL,"BUY SENSEX (5m · Active) | Entry ~84,734.35 | SL 84,527.70 | TP1 84,941.00 (1R, close 50%) | TP2 85,044.32 (1.5R) | Signal bar closed 15 Dec 13:20 IST"
 15 Dec 13:30 IST,SENSEX,15m,SIGNAL,"BUY SENSEX (15m · Intraday) | Entry ~84,732.89 | SL 84,335.43 | TP1 85,130.35 (1R, close 50%) | TP2 85,527.81 (2R) | Signal bar closed 15 Dec 13:30 IST"
+15 Dec 13:35 IST,XAUUSD,5m,SIGNAL,"BUY XAUUSD (5m · Active) | Entry ~3,732.20 | SL 3,723.80 | TP1 3,740.60 (1R, close 50%) | TP2 3,744.80 (1.5R) | Signal bar closed 15 Dec 13:35 IST |  | Spot XAUUSD equivalent (futures +20.45 vs spot): | Entry ~ 3,711.75 | SL 3,703.35 | TP1 3,720.15 | TP2 3,724.35"
