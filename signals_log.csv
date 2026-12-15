@@ -435,3 +435,4 @@ time_ist,asset,timeframe,event,details
 15 Dec 15:15 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) LONG | Closed at 25,913.00 by 15:15 square-off. | Trade result: -0.60R (before costs)"
 15 Dec 15:15 IST,NIFTY,15m,EXIT,"EXIT NIFTY (15m · Intraday) LONG | Closed at 25,913.00 by 15:15 square-off. | Trade result: -0.19R (before costs)"
 15 Dec 15:15 IST,SENSEX,15m,EXIT,"EXIT SENSEX (15m · Intraday) LONG | Closed at 84,533.15 by 15:15 square-off. | Trade result: -0.36R (before costs)"
+15 Dec 15:20 IST,XAUUSD,5m,SIGNAL,"BUY XAUUSD (5m · Active) | Entry ~3,722.30 | SL 3,717.63 | TP1 3,726.97 (1R, close 50%) | TP2 3,729.31 (1.5R) | Signal bar closed 15 Dec 15:20 IST |  | Spot XAUUSD equivalent (futures +21.62 vs spot): | Entry ~ 3,700.68 | SL 3,696.01 | TP1 3,705.35 | TP2 3,707.69"
