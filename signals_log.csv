@@ -416,3 +416,4 @@ time_ist,asset,timeframe,event,details
 15 Dec 12:15 IST,BTCUSD,5m,TP1,"TP1 HIT BTCUSD (5m · Active) | 43,917.76 reached: 50% closed at +1R. | Stop moved to 44,319.25 (breakeven). | Runner target TP2 43,694.71"
 15 Dec 12:15 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) SHORT | Closed at 43,694.71 by TP2 target. | Trade result: +1.25R (before costs)"
 15 Dec 12:30 IST,NIFTY,15m,SIGNAL,"BUY NIFTY (15m · Intraday) | Entry ~25,931.60 | SL 25,834.40 | TP1 26,028.80 (1R, close 50%) | TP2 26,126.00 (2R) | Signal bar closed 15 Dec 12:30 IST"
+15 Dec 12:35 IST,NIFTY,5m,SIGNAL,"BUY NIFTY (5m · Active) | Entry ~25,965.90 | SL 25,878.40 | TP1 26,053.40 (1R, close 50%) | TP2 26,097.15 (1.5R) | Signal bar closed 15 Dec 12:35 IST"
