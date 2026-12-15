@@ -432,3 +432,6 @@ time_ist,asset,timeframe,event,details
 15 Dec 14:05 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) SHORT | Closed at 44,327.64 by stop loss. | Trade result: -1.00R (before costs)"
 15 Dec 14:20 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) LONG | Closed at 84,527.70 by stop loss. | Trade result: -1.00R (before costs)"
 15 Dec 14:55 IST,XAUUSD,5m,EXIT,"EXIT XAUUSD (5m · Active) LONG | Closed at 3,720.75 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAUUSD equivalent (futures +22.95 vs spot): | Closed at 3,697.80"
+15 Dec 15:15 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) LONG | Closed at 25,913.00 by 15:15 square-off. | Trade result: -0.60R (before costs)"
+15 Dec 15:15 IST,NIFTY,15m,EXIT,"EXIT NIFTY (15m · Intraday) LONG | Closed at 25,913.00 by 15:15 square-off. | Trade result: -0.19R (before costs)"
+15 Dec 15:15 IST,SENSEX,15m,EXIT,"EXIT SENSEX (15m · Intraday) LONG | Closed at 84,533.15 by 15:15 square-off. | Trade result: -0.36R (before costs)"
