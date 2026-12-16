@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.14,
    0.219,
    0.38,
    0.25,
@@ -12,10 +11,10 @@
    0.119,
    0.184,
    0.293,
-   0.364
+   0.364,
+   0.183
   ],
   "XAUUSD": [
-   13.335,
    10.985,
    22.725,
    23.3,
@@ -26,7 +25,8 @@
    13.41,
    14.775,
    22.745,
-   24.605
+   24.605,
+   18.845
   ]
  },
  "guard": {
@@ -37,18 +37,18 @@
   "BTCUSD|15m": {
    "day": 20803,
    "day_losses": 0,
-   "last_bar": 1797434100,
+   "last_bar": 1797435000,
    "trade": {
     "R": 1058.0703125,
-    "done1": false,
+    "done1": true,
     "entry": 43944.8515625,
     "filled": true,
     "opened": 1797405300,
-    "realized": 0.0,
+    "realized": 0.5,
     "side": -1,
     "signal_close": 43977.890625,
     "sl": 45002.921875,
-    "stop": 45002.921875,
+    "stop": 43839.04453125,
     "t1": 42886.78125,
     "t2": 41828.7109375
    }
@@ -75,18 +75,18 @@
   "BTCUSD|5m": {
    "day": 20803,
    "day_losses": 1,
-   "last_bar": 1797435300,
+   "last_bar": 1797435600,
    "trade": {
     "R": 844.9921875,
-    "done1": false,
+    "done1": true,
     "entry": 43563.44921875,
     "filled": true,
     "opened": 1797412800,
-    "realized": 0.0,
+    "realized": 0.5,
     "side": -1,
     "signal_close": 43559.421875,
     "sl": 44408.44140625,
-    "stop": 44408.44140625,
+    "stop": 43478.95,
     "t1": 42718.45703125,
     "t2": 42295.9609375
    }
@@ -130,7 +130,7 @@
   "XAGUSD|15m": {
    "day": 20803,
    "day_losses": 0,
-   "last_bar": 1797434100,
+   "last_bar": 1797435000,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -155,13 +155,13 @@
   "XAGUSD|5m": {
    "day": 20803,
    "day_losses": 0,
-   "last_bar": 1797435000,
+   "last_bar": 1797435300,
    "trade": null
   },
   "XAUUSD|15m": {
    "day": 20803,
    "day_losses": 0,
-   "last_bar": 1797434100,
+   "last_bar": 1797435000,
    "trade": {
     "R": 23.699951171875,
     "done1": false,
@@ -186,7 +186,7 @@
   "XAUUSD|5m": {
    "day": 20803,
    "day_losses": 3,
-   "last_bar": 1797435000,
+   "last_bar": 1797435300,
    "trade": {
     "R": 12.454227321375129,
     "done1": true,
@@ -204,5 +204,5 @@
   }
  },
  "last_heartbeat": "2026-12-16",
- "sent_since_heartbeat": 52
+ "sent_since_heartbeat": 54
 }
