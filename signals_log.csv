@@ -471,3 +471,5 @@ time_ist,asset,timeframe,event,details
 16 Dec 12:20 IST,SENSEX,5m,TP1,"TP1 HIT SENSEX (5m · Active) | 83,788.21 reached: 50% closed at +1R. | Stop moved to 83,949.52 (breakeven). | Runner target TP2 83,698.60"
 16 Dec 12:35 IST,BTCUSD,5m,TP1,"TP1 HIT BTCUSD (5m · Active) | 44,230.21 reached: 50% closed at +1R. | Stop moved to 44,531.35 (breakeven). | Runner target TP2 44,062.91"
 16 Dec 12:35 IST,NIFTY,5m,TP1,"TP1 HIT NIFTY (5m · Active) | 25,676.40 reached: 50% closed at +1R. | Stop moved to 25,724.69 (breakeven). | Runner target TP2 25,649.58"
+16 Dec 12:30 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) SHORT | Closed at 83,698.60 by TP2 target. | Trade result: +1.25R (before costs)"
+16 Dec 12:40 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) SHORT | Closed at 44,062.91 by TP2 target. | Trade result: +1.25R (before costs)"
