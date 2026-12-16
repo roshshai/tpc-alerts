@@ -474,3 +474,4 @@ time_ist,asset,timeframe,event,details
 16 Dec 12:30 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) SHORT | Closed at 83,698.60 by TP2 target. | Trade result: +1.25R (before costs)"
 16 Dec 12:40 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) SHORT | Closed at 44,062.91 by TP2 target. | Trade result: +1.25R (before costs)"
 16 Dec 12:45 IST,BTCUSD,15m,SIGNAL,"SELL BTCUSD (15m · Intraday) | Entry ~43,977.89 | SL 45,002.92 | TP1 42,952.86 (1R, close 50%) | TP2 41,927.83 (2R) | Signal bar closed 16 Dec 12:45 IST"
+16 Dec 12:45 IST,XAUUSD,5m,SIGNAL,"SELL XAUUSD (5m · Active) | Entry ~3,699.20 | SL 3,704.83 | TP1 3,693.57 (1R, close 50%) | TP2 3,690.76 (1.5R) | Signal bar closed 16 Dec 12:45 IST |  | Spot XAUUSD equivalent (futures +20.21 vs spot): | Entry ~ 3,678.98 | SL 3,684.61 | TP1 3,673.36 | TP2 3,670.54"
