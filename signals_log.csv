@@ -479,3 +479,4 @@ time_ist,asset,timeframe,event,details
 16 Dec 13:10 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) SHORT | Closed at 25,724.69 by breakeven stop. | Trade result: +0.55R (before costs)"
 16 Dec 13:15 IST,SENSEX,5m,SIGNAL,"SELL SENSEX (5m · Active) | Entry ~83,719.40 | SL 83,823.39 | TP1 83,615.41 (1R, close 50%) | TP2 83,563.41 (1.5R) | Signal bar closed 16 Dec 13:15 IST"
 16 Dec 13:25 IST,NIFTY,5m,SIGNAL,"SELL NIFTY (5m · Active) | Entry ~25,718.20 | SL 25,750.76 | TP1 25,685.63 (1R, close 50%) | TP2 25,669.35 (1.5R) | Signal bar closed 16 Dec 13:25 IST"
+16 Dec 13:30 IST,BTCUSD,1h,TP1,"TP1 HIT BTCUSD (1h · Standard) | 43,928.94 reached: 50% closed at +1R. | Stop moved to 44,902.86 (breakeven). | Runner target TP2 42,305.73"
