@@ -485,3 +485,6 @@ time_ist,asset,timeframe,event,details
 16 Dec 13:35 IST,XAUUSD,5m,SIGNAL,"SELL XAUUSD (5m · Active) | Entry ~3,695.40 | SL 3,707.00 | TP1 3,683.80 (1R, close 50%) | TP2 3,678.00 (1.5R) | Signal bar closed 16 Dec 13:35 IST |  | Spot XAUUSD equivalent (futures +21.84 vs spot): | Entry ~ 3,673.55 | SL 3,685.16 | TP1 3,661.95 | TP2 3,656.15"
 16 Dec 13:35 IST,XAGUSD,5m,SIGNAL,"SELL XAGUSD (5m · Active) | Entry ~42.46 | SL 42.79 | TP1 42.13 (1R, close 50%) | TP2 41.96 (1.5R) | Signal bar closed 16 Dec 13:35 IST |  | Spot XAGUSD equivalent (futures +0.20 vs spot): | Entry ~ 42.26 | SL 42.59 | TP1 41.93 | TP2 41.76"
 16 Dec 13:40 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) SHORT | Closed at 83,711.05 by TP2 target. | Trade result: +1.25R (before costs)"
+16 Dec 14:05 IST,NIFTY,5m,TP1,"TP1 HIT NIFTY (5m · Active) | 25,685.63 reached: 50% closed at +1R. | Stop moved to 25,714.94 (breakeven). | Runner target TP2 25,669.35"
+16 Dec 14:05 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) SHORT | Closed at 25,669.35 by TP2 target. | Trade result: +1.25R (before costs)"
+16 Dec 14:05 IST,NIFTY,5m,SIGNAL,"SELL NIFTY (5m · Active) | Entry ~25,680.45 | SL 25,726.60 | TP1 25,634.30 (1R, close 50%) | TP2 25,611.22 (1.5R) | Signal bar closed 16 Dec 14:05 IST"
