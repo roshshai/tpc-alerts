@@ -491,3 +491,4 @@ time_ist,asset,timeframe,event,details
 16 Dec 14:05 IST,SENSEX,5m,SIGNAL,"SELL SENSEX (5m · Active) | Entry ~83,624.58 | SL 83,768.24 | TP1 83,480.91 (1R, close 50%) | TP2 83,409.08 (1.5R) | Signal bar closed 16 Dec 14:05 IST"
 16 Dec 14:35 IST,BTCUSD,5m,TP1,"TP1 HIT BTCUSD (5m · Active) | 44,177.12 reached: 50% closed at +1R. | Stop moved to 44,382.73 (breakeven). | Runner target TP2 44,062.90"
 16 Dec 14:40 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) SHORT | Closed at 44,062.90 by TP2 target. | Trade result: +1.25R (before costs)"
+16 Dec 14:40 IST,XAUUSD,5m,TP1,"TP1 HIT XAUUSD (5m · Active) | 3,682.00 reached: 50% closed at +1R. | Stop moved to 3,693.25 (breakeven). | Runner target TP2 3,675.75 |  | Spot XAUUSD equivalent (futures +20.90 vs spot): | TP1 hit 3,661.10 | New stop 3,672.35 | TP2 3,654.85"
