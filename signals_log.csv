@@ -481,3 +481,6 @@ time_ist,asset,timeframe,event,details
 16 Dec 13:25 IST,NIFTY,5m,SIGNAL,"SELL NIFTY (5m · Active) | Entry ~25,718.20 | SL 25,750.76 | TP1 25,685.63 (1R, close 50%) | TP2 25,669.35 (1.5R) | Signal bar closed 16 Dec 13:25 IST"
 16 Dec 13:30 IST,BTCUSD,1h,TP1,"TP1 HIT BTCUSD (1h · Standard) | 43,928.94 reached: 50% closed at +1R. | Stop moved to 44,902.86 (breakeven). | Runner target TP2 42,305.73"
 16 Dec 13:35 IST,BTCUSD,5m,SIGNAL,"SELL BTCUSD (5m · Active) | Entry ~44,404.45 | SL 44,634.02 | TP1 44,174.88 (1R, close 50%) | TP2 44,060.09 (1.5R) | Signal bar closed 16 Dec 13:35 IST"
+16 Dec 13:30 IST,SENSEX,5m,TP1,"TP1 HIT SENSEX (5m · Active) | 83,733.52 reached: 50% closed at +1R. | Stop moved to 83,773.96 (breakeven). | Runner target TP2 83,711.05"
+16 Dec 13:35 IST,XAUUSD,5m,SIGNAL,"SELL XAUUSD (5m · Active) | Entry ~3,695.40 | SL 3,707.00 | TP1 3,683.80 (1R, close 50%) | TP2 3,678.00 (1.5R) | Signal bar closed 16 Dec 13:35 IST |  | Spot XAUUSD equivalent (futures +21.84 vs spot): | Entry ~ 3,673.55 | SL 3,685.16 | TP1 3,661.95 | TP2 3,656.15"
+16 Dec 13:35 IST,XAGUSD,5m,SIGNAL,"SELL XAGUSD (5m · Active) | Entry ~42.46 | SL 42.79 | TP1 42.13 (1R, close 50%) | TP2 41.96 (1.5R) | Signal bar closed 16 Dec 13:35 IST |  | Spot XAGUSD equivalent (futures +0.20 vs spot): | Entry ~ 42.26 | SL 42.59 | TP1 41.93 | TP2 41.76"

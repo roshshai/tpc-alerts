@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.174,
    0.102,
    0.032,
    0.019,
@@ -12,10 +11,10 @@
    0.262,
    0.274,
    0.312,
-   0.284
+   0.284,
+   0.246
   ],
   "XAUUSD": [
-   22.785,
    20.265,
    14.85,
    13.92,
@@ -26,7 +25,8 @@
    23.48,
    21.98,
    22.625,
-   21.84
+   21.84,
+   23.68
   ]
  },
  "guard": {
@@ -75,12 +75,20 @@
   "BTCUSD|5m": {
    "day": 20803,
    "day_losses": 1,
-   "last_bar": 1797408000,
+   "last_bar": 1797408300,
    "trade": {
-    "filled": false,
+    "R": 228.44986444257665,
+    "done1": false,
+    "entry": 44405.5703125,
+    "filled": true,
+    "opened": 1797408300,
+    "realized": 0.0,
     "side": -1,
     "signal_close": 44404.44921875,
-    "sl": 44634.02017694258
+    "sl": 44634.02017694258,
+    "stop": 44634.02017694258,
+    "t1": 44177.12044805742,
+    "t2": 44062.895515836135
    }
   },
   "NIFTY|15m": {
@@ -98,7 +106,7 @@
   "NIFTY|5m": {
    "day": 20803,
    "day_losses": 0,
-   "last_bar": 1797408000,
+   "last_bar": 1797408300,
    "trade": {
     "R": 32.565436977369245,
     "done1": false,
@@ -129,18 +137,18 @@
   "SENSEX|5m": {
    "day": 20803,
    "day_losses": 1,
-   "last_bar": 1797407400,
+   "last_bar": 1797407700,
    "trade": {
     "R": 44.937047612533206,
-    "done1": false,
+    "done1": true,
     "entry": 83778.453125,
     "filled": true,
     "opened": 1797407100,
-    "realized": 0.0,
+    "realized": 0.5,
     "side": -1,
     "signal_close": 83719.3984375,
     "sl": 83823.39017261253,
-    "stop": 83823.39017261253,
+    "stop": 83773.95942023875,
     "t1": 83733.51607738747,
     "t2": 83711.0475535812
    }
@@ -173,8 +181,13 @@
   "XAGUSD|5m": {
    "day": 20803,
    "day_losses": 0,
-   "last_bar": 1797407700,
-   "trade": null
+   "last_bar": 1797408000,
+   "trade": {
+    "filled": false,
+    "side": -1,
+    "signal_close": 42.459999084472656,
+    "sl": 42.790000915527344
+   }
   },
   "XAUUSD|15m": {
    "day": 20803,
@@ -191,10 +204,15 @@
   "XAUUSD|5m": {
    "day": 20803,
    "day_losses": 1,
-   "last_bar": 1797407700,
-   "trade": null
+   "last_bar": 1797408000,
+   "trade": {
+    "filled": false,
+    "side": -1,
+    "signal_close": 3695.39990234375,
+    "sl": 3707.0
+   }
   }
  },
  "last_heartbeat": "2026-12-16",
- "sent_since_heartbeat": 22
+ "sent_since_heartbeat": 25
 }
