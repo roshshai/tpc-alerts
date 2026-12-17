@@ -561,3 +561,4 @@ time_ist,asset,timeframe,event,details
 17 Dec 16:05 IST,BTCUSD,5m,TP1,"TP1 HIT BTCUSD (5m · Active) | 45,583.38 reached: 50% closed at +1R. | Stop moved to 45,262.02 (breakeven). | Runner target TP2 45,761.91"
 17 Dec 16:15 IST,BTCUSD,15m,EXIT,"EXIT BTCUSD (15m · Intraday) LONG | Closed at 45,502.43 by TP2 target. | Trade result: +1.50R (before costs)"
 17 Dec 16:15 IST,BTCUSD,15m,SIGNAL,"BUY BTCUSD (15m · Intraday) | Entry ~45,418.66 | SL 44,765.28 | TP1 46,072.04 (1R, close 50%) | TP2 46,725.42 (2R) | Signal bar closed 17 Dec 16:15 IST"
+17 Dec 16:35 IST,XAGUSD,5m,SIGNAL,"BUY XAGUSD (5m · Active) | Entry ~43.42 | SL 43.33 | TP1 43.52 (1R, close 50%) | TP2 43.57 (1.5R) | Signal bar closed 17 Dec 16:35 IST |  | Spot XAGUSD equivalent (futures +0.20 vs spot): | Entry ~ 43.23 | SL 43.13 | TP1 43.33 | TP2 43.37"
