@@ -543,3 +543,4 @@ time_ist,asset,timeframe,event,details
 17 Dec 13:45 IST,XAUUSD,15m,EXIT,"EXIT XAUUSD (15m · Intraday) LONG | Closed at 3,692.63 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAUUSD equivalent (futures +19.94 vs spot): | Closed at 3,672.70"
 17 Dec 13:45 IST,SENSEX,15m,SIGNAL,"SELL SENSEX (15m · Intraday) | Entry ~83,449.81 | SL 83,684.33 | TP1 83,215.29 (1R, close 50%) | TP2 82,980.77 (2R) | Signal bar closed 17 Dec 13:45 IST"
 17 Dec 13:50 IST,XAGUSD,5m,SIGNAL,"BUY XAGUSD (5m · Active) | Entry ~43.27 | SL 43.14 | TP1 43.40 (1R, close 50%) | TP2 43.47 (1.5R) | Signal bar closed 17 Dec 13:50 IST |  | Spot XAGUSD equivalent (futures +0.20 vs spot): | Entry ~ 43.07 | SL 42.94 | TP1 43.20 | TP2 43.27"
+17 Dec 14:15 IST,BTCUSD,15m,SIGNAL,"BUY BTCUSD (15m · Intraday) | Entry ~45,214.88 | SL 44,929.77 | TP1 45,499.99 (1R, close 50%) | TP2 45,785.10 (2R) | Signal bar closed 17 Dec 14:15 IST"
