@@ -37,19 +37,19 @@
   "BTCUSD|15m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797481800,
+   "last_bar": 1797482700,
    "trade": null
   },
   "BTCUSD|1h": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797476400,
+   "last_bar": 1797480000,
    "trade": null
   },
   "BTCUSD|5m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797483000,
+   "last_bar": 1797483300,
    "trade": {
     "R": 170.65771329220297,
     "done1": false,
@@ -68,7 +68,7 @@
   "NIFTY|15m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797481800,
+   "last_bar": 1797482700,
    "trade": null
   },
   "NIFTY|1h": {
@@ -80,7 +80,7 @@
   "NIFTY|5m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797483000,
+   "last_bar": 1797483300,
    "trade": {
     "R": 183.849609375,
     "done1": false,
@@ -99,7 +99,7 @@
   "SENSEX|15m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797481800,
+   "last_bar": 1797482700,
    "trade": null
   },
   "SENSEX|1h": {
@@ -111,13 +111,13 @@
   "SENSEX|5m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797482400,
+   "last_bar": 1797482700,
    "trade": null
   },
   "XAGUSD|15m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797481800,
+   "last_bar": 1797482700,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -136,31 +136,31 @@
   "XAGUSD|1h": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797476400,
+   "last_bar": 1797480000,
    "trade": null
   },
   "XAGUSD|5m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797482700,
+   "last_bar": 1797483000,
    "trade": null
   },
   "XAUUSD|15m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797481800,
+   "last_bar": 1797482700,
    "trade": null
   },
   "XAUUSD|1h": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797476400,
+   "last_bar": 1797480000,
    "trade": null
   },
   "XAUUSD|5m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797482700,
+   "last_bar": 1797483000,
    "trade": null
   }
  },
