@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.147,
    0.143,
    0.163,
    0.125,
@@ -12,10 +11,10 @@
    0.244,
    0.166,
    0.144,
-   0.057
+   0.057,
+   0.028
   ],
   "XAUUSD": [
-   18.55,
    19.465,
    18.505,
    15.93,
@@ -26,7 +25,8 @@
    21.3,
    19.37,
    15.385,
-   12.65
+   12.65,
+   16.25
   ]
  },
  "guard": {
@@ -37,7 +37,7 @@
   "BTCUSD|15m": {
    "day": 20804,
    "day_losses": 1,
-   "last_bar": 1797498000,
+   "last_bar": 1797498900,
    "trade": null
   },
   "BTCUSD|1h": {
@@ -49,13 +49,13 @@
   "BTCUSD|5m": {
    "day": 20804,
    "day_losses": 2,
-   "last_bar": 1797499200,
+   "last_bar": 1797499500,
    "trade": null
   },
   "NIFTY|15m": {
    "day": 20804,
    "day_losses": 1,
-   "last_bar": 1797498000,
+   "last_bar": 1797498900,
    "trade": {
     "R": 72.97519826120333,
     "done1": false,
@@ -80,13 +80,13 @@
   "NIFTY|5m": {
    "day": 20804,
    "day_losses": 1,
-   "last_bar": 1797499200,
+   "last_bar": 1797499500,
    "trade": null
   },
   "SENSEX|15m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797498000,
+   "last_bar": 1797498900,
    "trade": {
     "R": 185.5840023655037,
     "done1": false,
@@ -111,13 +111,13 @@
   "SENSEX|5m": {
    "day": 20804,
    "day_losses": 1,
-   "last_bar": 1797498600,
+   "last_bar": 1797498900,
    "trade": null
   },
   "XAGUSD|15m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797498000,
+   "last_bar": 1797498900,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -142,7 +142,7 @@
   "XAGUSD|5m": {
    "day": 20804,
    "day_losses": 1,
-   "last_bar": 1797498900,
+   "last_bar": 1797499200,
    "trade": {
     "R": 0.125,
     "done1": false,
@@ -161,7 +161,7 @@
   "XAUUSD|15m": {
    "day": 20804,
    "day_losses": 1,
-   "last_bar": 1797498000,
+   "last_bar": 1797498900,
    "trade": {
     "R": 8.961689767735606,
     "done1": false,
@@ -186,7 +186,7 @@
   "XAUUSD|5m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797498900,
+   "last_bar": 1797499200,
    "trade": null
   }
  },
