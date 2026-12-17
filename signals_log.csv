@@ -576,3 +576,4 @@ time_ist,asset,timeframe,event,details
 17 Dec 19:05 IST,XAUUSD,5m,EXIT,"EXIT XAUUSD (5m · Active) LONG | Closed at 3,699.47 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAUUSD equivalent (futures +18.83 vs spot): | Closed at 3,680.64"
 17 Dec 19:05 IST,XAGUSD,5m,EXIT,EXIT XAGUSD (5m · Active) LONG | Closed at 43.64 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAGUSD equivalent (futures +0.18 vs spot): | Closed at 43.46
 17 Dec 19:35 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) LONG | Closed at 45,402.14 by stop loss. | Trade result: -1.00R (before costs)"
+17 Dec 19:45 IST,XAUUSD,15m,EXIT,"EXIT XAUUSD (15m · Intraday) LONG | Closed at 3,691.20 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAUUSD equivalent (futures +22.70 vs spot): | Closed at 3,668.50"
