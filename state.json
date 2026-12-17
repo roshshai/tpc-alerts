@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   -0.102,
    -0.036,
    -0.07,
    0.358,
@@ -12,10 +11,10 @@
    0.022,
    0.185,
    0.39,
-   0.31
+   0.31,
+   0.054
   ],
   "XAUUSD": [
-   9.16,
    9.57,
    9.88,
    24.6,
@@ -26,43 +25,31 @@
    13.14,
    21.67,
    25.77,
-   21.23
+   21.23,
+   11.595
   ]
  },
  "guard": {
   "day": 20804,
-  "r": 1.6500000000000012
+  "r": 2.200000000000003
  },
  "keys": {
   "BTCUSD|15m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797471000,
+   "last_bar": 1797471900,
    "trade": null
   },
   "BTCUSD|1h": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797465600,
-   "trade": {
-    "R": 1082.140625,
-    "done1": true,
-    "entry": 45011.078125,
-    "filled": true,
-    "opened": 1797346800,
-    "realized": 0.5,
-    "side": -1,
-    "signal_close": 45021.51953125,
-    "sl": 46093.21875,
-    "stop": 44902.8640625,
-    "t1": 43928.9375,
-    "t2": 42305.7265625
-   }
+   "last_bar": 1797469200,
+   "trade": null
   },
   "BTCUSD|5m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797472200,
+   "last_bar": 1797472500,
    "trade": null
   },
   "NIFTY|15m": {
@@ -104,7 +91,7 @@
   "XAGUSD|15m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797471000,
+   "last_bar": 1797471900,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -123,34 +110,34 @@
   "XAGUSD|1h": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797465600,
+   "last_bar": 1797469200,
    "trade": null
   },
   "XAGUSD|5m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797471900,
+   "last_bar": 1797472200,
    "trade": null
   },
   "XAUUSD|15m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797471000,
+   "last_bar": 1797471900,
    "trade": null
   },
   "XAUUSD|1h": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797465600,
+   "last_bar": 1797469200,
    "trade": null
   },
   "XAUUSD|5m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797471900,
+   "last_bar": 1797472200,
    "trade": null
   }
  },
  "last_heartbeat": "2026-12-16",
- "sent_since_heartbeat": 59
+ "sent_since_heartbeat": 60
 }
