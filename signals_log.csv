@@ -556,3 +556,5 @@ time_ist,asset,timeframe,event,details
 17 Dec 15:15 IST,BTCUSD,15m,SIGNAL,"BUY BTCUSD (15m · Intraday) | Entry ~44,940.54 | SL 44,660.63 | TP1 45,220.45 (1R, close 50%) | TP2 45,500.36 (2R) | Signal bar closed 17 Dec 15:15 IST"
 17 Dec 15:15 IST,NIFTY,15m,EXIT,"EXIT NIFTY (15m · Intraday) SHORT | Closed at 25,641.40 by 15:15 square-off. | Trade result: -0.36R (before costs)"
 17 Dec 15:15 IST,SENSEX,15m,EXIT,"EXIT SENSEX (15m · Intraday) SHORT | Closed at 83,486.92 by 15:15 square-off. | Trade result: +0.06R (before costs)"
+17 Dec 16:00 IST,BTCUSD,5m,SIGNAL,"BUY BTCUSD (5m · Active) | Entry ~45,241.85 | SL 44,869.24 | TP1 45,614.46 (1R, close 50%) | TP2 45,800.77 (1.5R) | Signal bar closed 17 Dec 16:00 IST"
+17 Dec 16:00 IST,BTCUSD,15m,TP1,"TP1 HIT BTCUSD (15m · Intraday) | 45,221.83 reached: 50% closed at +1R. | Stop moved to 44,969.29 (breakeven). | Runner target TP2 45,502.43"
