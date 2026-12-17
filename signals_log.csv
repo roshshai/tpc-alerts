@@ -589,3 +589,4 @@ time_ist,asset,timeframe,event,details
 17 Dec 22:40 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) LONG | Closed at 46,250.19 by TP2 target. | Trade result: +1.25R (before costs)"
 17 Dec 22:40 IST,BTCUSD,5m,SIGNAL,"BUY BTCUSD (5m · Active) | Entry ~46,212.16 | SL 45,549.68 | TP1 46,874.64 (1R, close 50%) | TP2 47,205.88 (1.5R) | Signal bar closed 17 Dec 22:40 IST"
 17 Dec 23:45 IST,BTCUSD,15m,TP1,"TP1 HIT BTCUSD (15m · Intraday) | 46,358.44 reached: 50% closed at +1R. | Stop moved to 45,778.85 (breakeven). | Runner target TP2 47,002.43"
+18 Dec 01:45 IST,BTCUSD,15m,EXIT,"EXIT BTCUSD (15m · Intraday) LONG | Closed at 45,778.85 by breakeven stop. | Trade result: +0.55R (before costs)"
