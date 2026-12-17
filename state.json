@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.116,
    0.138,
    0.196,
    0.198,
@@ -12,10 +11,10 @@
    0.17,
    0.152,
    0.236,
-   0.261
+   0.261,
+   0.152
   ],
   "XAUUSD": [
-   17.645,
    18.665,
    17.995,
    15.27,
@@ -26,7 +25,8 @@
    14.705,
    16.815,
    22.91,
-   21.79
+   21.79,
+   18.535
   ]
  },
  "guard": {
@@ -37,24 +37,32 @@
   "BTCUSD|15m": {
    "day": 20804,
    "day_losses": 1,
-   "last_bar": 1797503400,
+   "last_bar": 1797504300,
    "trade": {
-    "filled": false,
+    "R": 650.96875,
+    "done1": false,
+    "entry": 45416.25,
+    "filled": true,
+    "opened": 1797504300,
+    "realized": 0.0,
     "side": 1,
     "signal_close": 45418.66015625,
-    "sl": 44765.28125
+    "sl": 44765.28125,
+    "stop": 44765.28125,
+    "t1": 46067.21875,
+    "t2": 46718.1875
    }
   },
   "BTCUSD|1h": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797498000,
+   "last_bar": 1797501600,
    "trade": null
   },
   "BTCUSD|5m": {
    "day": 20804,
    "day_losses": 2,
-   "last_bar": 1797504600,
+   "last_bar": 1797504900,
    "trade": {
     "R": 357.0703125,
     "done1": true,
@@ -109,7 +117,7 @@
   "XAGUSD|15m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797503400,
+   "last_bar": 1797504300,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -128,19 +136,19 @@
   "XAGUSD|1h": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797498000,
+   "last_bar": 1797501600,
    "trade": null
   },
   "XAGUSD|5m": {
    "day": 20804,
    "day_losses": 1,
-   "last_bar": 1797504300,
+   "last_bar": 1797504600,
    "trade": null
   },
   "XAUUSD|15m": {
    "day": 20804,
    "day_losses": 1,
-   "last_bar": 1797503400,
+   "last_bar": 1797504300,
    "trade": {
     "R": 8.961689767735606,
     "done1": false,
@@ -159,13 +167,13 @@
   "XAUUSD|1h": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797498000,
+   "last_bar": 1797501600,
    "trade": null
   },
   "XAUUSD|5m": {
    "day": 20804,
    "day_losses": 0,
-   "last_bar": 1797504300,
+   "last_bar": 1797504600,
    "trade": null
   }
  },
