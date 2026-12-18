@@ -601,3 +601,4 @@ time_ist,asset,timeframe,event,details
 18 Dec 10:30 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) SHORT | Closed at 83,538.02 by stop loss. | Trade result: -1.00R (before costs)"
 18 Dec 11:05 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) SHORT | Closed at 44,657.40 by breakeven stop. | Trade result: +0.55R (before costs)"
 18 Dec 11:25 IST,BTCUSD,5m,SIGNAL,"SELL BTCUSD (5m · Active) | Entry ~44,731.60 | SL 44,884.52 | TP1 44,578.69 (1R, close 50%) | TP2 44,502.23 (1.5R) | Signal bar closed 18 Dec 11:25 IST"
+18 Dec 11:35 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) SHORT | Closed at 44,884.52 by stop loss. | Trade result: -1.00R (before costs)"
