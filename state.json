@@ -59,9 +59,9 @@
    "trade": null
   },
   "BTCUSD|5m": {
-   "day": 20807,
-   "day_losses": 3,
-   "last_bar": 1797791100,
+   "day": 20808,
+   "day_losses": 0,
+   "last_bar": 1797791400,
    "trade": null
   },
   "NIFTY|15m": {
