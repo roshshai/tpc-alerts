@@ -30,15 +30,13 @@
   ]
  },
  "guard": {
-  "day": 20807,
-  "notified": true,
-  "r": -3.0
+  "day": 20808
  },
  "keys": {
   "BTCUSD|15m": {
    "day": 20807,
    "day_losses": 0,
-   "last_bar": 1797789600,
+   "last_bar": 1797790500,
    "trade": {
     "R": 1080.25,
     "done1": false,
@@ -63,7 +61,7 @@
   "BTCUSD|5m": {
    "day": 20807,
    "day_losses": 3,
-   "last_bar": 1797790500,
+   "last_bar": 1797791100,
    "trade": null
   },
   "NIFTY|15m": {
