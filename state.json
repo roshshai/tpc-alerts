@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.154,
    0.095,
    0.105,
    0.198,
@@ -12,10 +11,10 @@
    0.216,
    0.201,
    0.221,
-   0.204
+   0.204,
+   0.195
   ],
   "XAUUSD": [
-   15.51,
    15.27,
    12.345,
    18.12,
@@ -26,7 +25,8 @@
    21.065,
    21.575,
    19.365,
-   17.63
+   17.63,
+   18.215
   ]
  },
  "guard": {
@@ -37,7 +37,7 @@
   "BTCUSD|15m": {
    "day": 20808,
    "day_losses": 1,
-   "last_bar": 1797852600,
+   "last_bar": 1797853500,
    "trade": {
     "R": 575.62890625,
     "done1": true,
@@ -56,7 +56,7 @@
   "BTCUSD|1h": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797847200,
+   "last_bar": 1797850800,
    "trade": {
     "R": 901.453125,
     "done1": false,
@@ -75,7 +75,7 @@
   "BTCUSD|5m": {
    "day": 20808,
    "day_losses": 1,
-   "last_bar": 1797853800,
+   "last_bar": 1797854100,
    "trade": {
     "R": 402.3515625,
     "done1": false,
@@ -130,7 +130,7 @@
   "XAGUSD|15m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797852600,
+   "last_bar": 1797853500,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -149,13 +149,13 @@
   "XAGUSD|1h": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797847200,
+   "last_bar": 1797850800,
    "trade": null
   },
   "XAGUSD|5m": {
    "day": 20808,
    "day_losses": 1,
-   "last_bar": 1797853500,
+   "last_bar": 1797853800,
    "trade": {
     "R": 0.1100006103515625,
     "done1": false,
@@ -174,19 +174,24 @@
   "XAUUSD|15m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797852600,
-   "trade": null
+   "last_bar": 1797853500,
+   "trade": {
+    "filled": false,
+    "side": -1,
+    "signal_close": 3658.5,
+    "sl": 3666.3593689357517
+   }
   },
   "XAUUSD|1h": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797847200,
+   "last_bar": 1797850800,
    "trade": null
   },
   "XAUUSD|5m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797853500,
+   "last_bar": 1797853800,
    "trade": {
     "R": 8.39990234375,
     "done1": false,
@@ -204,5 +209,5 @@
   }
  },
  "last_heartbeat": "2026-12-21",
- "sent_since_heartbeat": 22
+ "sent_since_heartbeat": 23
 }
