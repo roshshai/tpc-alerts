@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.231,
    0.127,
    0.097,
    0.077,
@@ -12,10 +11,10 @@
    0.239,
    0.354,
    0.307,
-   0.245
+   0.245,
+   0.177
   ],
   "XAUUSD": [
-   18.89,
    14.915,
    13.075,
    13.645,
@@ -26,7 +25,8 @@
    18.78,
    23.135,
    22.205,
-   20.475
+   20.475,
+   17.83
   ]
  },
  "guard": {
@@ -37,7 +37,7 @@
   "BTCUSD|15m": {
    "day": 20808,
    "day_losses": 1,
-   "last_bar": 1797839100,
+   "last_bar": 1797840000,
    "trade": {
     "R": 575.62890625,
     "done1": false,
@@ -62,13 +62,13 @@
   "BTCUSD|5m": {
    "day": 20808,
    "day_losses": 1,
-   "last_bar": 1797840300,
+   "last_bar": 1797840600,
    "trade": null
   },
   "NIFTY|15m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797839100,
+   "last_bar": 1797840000,
    "trade": {
     "R": 63.099609375,
     "done1": false,
@@ -93,7 +93,7 @@
   "NIFTY|5m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797840300,
+   "last_bar": 1797840600,
    "trade": {
     "R": 40.201171875,
     "done1": false,
@@ -112,7 +112,7 @@
   "SENSEX|15m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797839100,
+   "last_bar": 1797840000,
    "trade": null
   },
   "SENSEX|1h": {
@@ -124,13 +124,13 @@
   "SENSEX|5m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797839700,
+   "last_bar": 1797840000,
    "trade": null
   },
   "XAGUSD|15m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797839100,
+   "last_bar": 1797840000,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -155,13 +155,13 @@
   "XAGUSD|5m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797840000,
+   "last_bar": 1797840300,
    "trade": null
   },
   "XAUUSD|15m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797839100,
+   "last_bar": 1797840000,
    "trade": null
   },
   "XAUUSD|1h": {
@@ -173,7 +173,7 @@
   "XAUUSD|5m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797840000,
+   "last_bar": 1797840300,
    "trade": {
     "R": 8.39990234375,
     "done1": false,
