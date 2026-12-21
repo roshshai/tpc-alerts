@@ -1,7 +1,6 @@
 {
  "gap_hist": {
   "XAGUSD": [
-   0.077,
    0.073,
    0.167,
    0.178,
@@ -12,10 +11,10 @@
    0.245,
    0.177,
    0.257,
-   0.231
+   0.231,
+   0.169
   ],
   "XAUUSD": [
-   13.645,
    14.825,
    19.45,
    17.175,
@@ -26,7 +25,8 @@
    20.475,
    17.83,
    19.16,
-   19.54
+   19.54,
+   17.505
   ]
  },
  "guard": {
@@ -37,7 +37,7 @@
   "BTCUSD|15m": {
    "day": 20808,
    "day_losses": 1,
-   "last_bar": 1797840000,
+   "last_bar": 1797840900,
    "trade": {
     "R": 575.62890625,
     "done1": false,
@@ -62,13 +62,13 @@
   "BTCUSD|5m": {
    "day": 20808,
    "day_losses": 1,
-   "last_bar": 1797841200,
+   "last_bar": 1797841500,
    "trade": null
   },
   "NIFTY|15m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797840000,
+   "last_bar": 1797840900,
    "trade": {
     "R": 63.099609375,
     "done1": false,
@@ -93,7 +93,7 @@
   "NIFTY|5m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797841200,
+   "last_bar": 1797841500,
    "trade": {
     "R": 40.201171875,
     "done1": false,
@@ -112,7 +112,7 @@
   "SENSEX|15m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797840000,
+   "last_bar": 1797840900,
    "trade": null
   },
   "SENSEX|1h": {
@@ -124,13 +124,18 @@
   "SENSEX|5m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797840600,
-   "trade": null
+   "last_bar": 1797840900,
+   "trade": {
+    "filled": false,
+    "side": -1,
+    "signal_close": 83228.1015625,
+    "sl": 83305.22443603915
+   }
   },
   "XAGUSD|15m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797840000,
+   "last_bar": 1797840900,
    "trade": {
     "R": 2.06500244140625,
     "done1": true,
@@ -155,13 +160,13 @@
   "XAGUSD|5m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797840900,
+   "last_bar": 1797841200,
    "trade": null
   },
   "XAUUSD|15m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797840000,
+   "last_bar": 1797840900,
    "trade": null
   },
   "XAUUSD|1h": {
@@ -173,7 +178,7 @@
   "XAUUSD|5m": {
    "day": 20808,
    "day_losses": 0,
-   "last_bar": 1797840900,
+   "last_bar": 1797841200,
    "trade": {
     "R": 8.39990234375,
     "done1": false,
@@ -191,5 +196,5 @@
   }
  },
  "last_heartbeat": "2026-12-21",
- "sent_since_heartbeat": 11
+ "sent_since_heartbeat": 12
 }
