@@ -644,3 +644,5 @@ time_ist,asset,timeframe,event,details
 21 Dec 13:50 IST,SENSEX,5m,SIGNAL,"SELL SENSEX (5m · Active) | Entry ~83,228.10 | SL 83,305.22 | TP1 83,150.98 (1R, close 50%) | TP2 83,112.42 (1.5R) | Signal bar closed 21 Dec 13:50 IST"
 21 Dec 14:30 IST,BTCUSD,5m,SIGNAL,"SELL BTCUSD (5m · Active) | Entry ~45,258.55 | SL 45,679.16 | TP1 44,837.94 (1R, close 50%) | TP2 44,627.64 (1.5R) | Signal bar closed 21 Dec 14:30 IST"
 21 Dec 14:30 IST,BTCUSD,1h,SIGNAL,"SELL BTCUSD (1h · Standard) | Entry ~45,258.55 | SL 46,178.26 | TP1 44,338.84 (1R, close 50%) | TP2 42,959.27 (2.5R) | Signal bar closed 21 Dec 14:30 IST"
+21 Dec 14:25 IST,SENSEX,5m,TP1,"TP1 HIT SENSEX (5m · Active) | 83,199.34 reached: 50% closed at +1R. | Stop moved to 83,246.99 (breakeven). | Runner target TP2 83,172.87"
+21 Dec 14:25 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) SHORT | Closed at 83,172.87 by TP2 target. | Trade result: +1.25R (before costs)"
