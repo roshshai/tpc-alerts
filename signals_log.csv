@@ -639,3 +639,4 @@ time_ist,asset,timeframe,event,details
 21 Dec 12:15 IST,NIFTY,15m,SIGNAL,"SELL NIFTY (15m · Intraday) | Entry ~25,572.55 | SL 25,637.35 | TP1 25,507.75 (1R, close 50%) | TP2 25,442.95 (2R) | Signal bar closed 21 Dec 12:15 IST"
 21 Dec 12:20 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) SHORT | Closed at 25,564.64 by TP2 target. | Trade result: +1.25R (before costs)"
 21 Dec 12:20 IST,NIFTY,5m,SIGNAL,"SELL NIFTY (5m · Active) | Entry ~25,560.55 | SL 25,600.80 | TP1 25,520.30 (1R, close 50%) | TP2 25,500.18 (1.5R) | Signal bar closed 21 Dec 12:20 IST"
+21 Dec 12:25 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) SHORT | Closed at 83,185.50 by TP2 target. | Trade result: +1.25R (before costs)"
