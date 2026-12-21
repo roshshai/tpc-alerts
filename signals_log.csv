@@ -679,3 +679,4 @@ time_ist,asset,timeframe,event,details
 22 Dec 02:00 IST,BTCUSD,5m,SIGNAL,"SELL BTCUSD (5m · Active) | Entry ~44,547.83 | SL 44,814.30 | TP1 44,281.36 (1R, close 50%) | TP2 44,148.12 (1.5R) | Signal bar closed 22 Dec 02:00 IST"
 22 Dec 02:00 IST,BTCUSD,15m,EXIT,"EXIT BTCUSD (15m · Intraday) SHORT | Closed at 44,457.99 by TP2 target. | Trade result: +1.50R (before costs)"
 22 Dec 02:00 IST,BTCUSD,15m,SIGNAL,"SELL BTCUSD (15m · Intraday) | Entry ~44,547.83 | SL 44,861.81 | TP1 44,233.85 (1R, close 50%) | TP2 43,919.87 (2R) | Signal bar closed 22 Dec 02:00 IST"
+22 Dec 02:40 IST,BTCUSD,5m,EXIT,"EXIT BTCUSD (5m · Active) SHORT | Closed at 44,814.30 by stop loss. | Trade result: -1.00R (before costs)"
