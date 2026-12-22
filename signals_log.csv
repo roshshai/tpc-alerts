@@ -687,3 +687,4 @@ time_ist,asset,timeframe,event,details
 22 Dec 11:15 IST,SENSEX,5m,SIGNAL,"SELL SENSEX (5m · Active) | Entry ~82,712.06 | SL 82,872.32 | TP1 82,551.80 (1R, close 50%) | TP2 82,471.68 (1.5R) | Signal bar closed 22 Dec 11:15 IST"
 22 Dec 11:55 IST,SENSEX,5m,TP1,"TP1 HIT SENSEX (5m · Active) | 82,548.54 reached: 50% closed at +1R. | Stop moved to 82,694.24 (breakeven). | Runner target TP2 82,467.59"
 22 Dec 12:20 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) SHORT | Closed at 82,467.59 by TP2 target. | Trade result: +1.25R (before costs)"
+22 Dec 12:45 IST,NIFTY,15m,TP1,"TP1 HIT NIFTY (15m · Intraday) | 25,249.15 reached: 50% closed at +1R. | Stop moved to 25,411.10 (breakeven). | Runner target TP2 25,069.20"
