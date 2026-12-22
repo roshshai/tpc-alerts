@@ -699,3 +699,5 @@ time_ist,asset,timeframe,event,details
 22 Dec 14:20 IST,SENSEX,5m,SIGNAL,"SELL SENSEX (5m · Active) | Entry ~82,551.53 | SL 82,654.84 | TP1 82,448.23 (1R, close 50%) | TP2 82,396.57 (1.5R) | Signal bar closed 22 Dec 14:20 IST"
 22 Dec 14:30 IST,SENSEX,15m,SIGNAL,"SELL SENSEX (15m · Intraday) | Entry ~82,549.03 | SL 82,750.76 | TP1 82,347.30 (1R, close 50%) | TP2 82,145.57 (2R) | Signal bar closed 22 Dec 14:30 IST"
 22 Dec 14:35 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) SHORT | Closed at 25,404.35 by stop loss. | Trade result: -1.00R (before costs)"
+22 Dec 14:45 IST,XAUUSD,15m,EXIT,"EXIT XAUUSD (15m · Intraday) SHORT | Closed at 3,620.73 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAUUSD equivalent (futures +15.44 vs spot): | Closed at 3,605.30"
+22 Dec 14:45 IST,NIFTY,15m,EXIT,"EXIT NIFTY (15m · Intraday) SHORT | Closed at 25,411.10 by breakeven stop. | Trade result: +0.55R (before costs)"
