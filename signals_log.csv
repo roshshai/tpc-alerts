@@ -688,3 +688,4 @@ time_ist,asset,timeframe,event,details
 22 Dec 11:55 IST,SENSEX,5m,TP1,"TP1 HIT SENSEX (5m · Active) | 82,548.54 reached: 50% closed at +1R. | Stop moved to 82,694.24 (breakeven). | Runner target TP2 82,467.59"
 22 Dec 12:20 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) SHORT | Closed at 82,467.59 by TP2 target. | Trade result: +1.25R (before costs)"
 22 Dec 12:45 IST,NIFTY,15m,TP1,"TP1 HIT NIFTY (15m · Intraday) | 25,249.15 reached: 50% closed at +1R. | Stop moved to 25,411.10 (breakeven). | Runner target TP2 25,069.20"
+22 Dec 13:15 IST,BTCUSD,5m,SIGNAL,"SELL BTCUSD (5m · Active) | Entry ~44,849.43 | SL 44,997.38 | TP1 44,701.48 (1R, close 50%) | TP2 44,627.51 (1.5R) | Signal bar closed 22 Dec 13:15 IST"
