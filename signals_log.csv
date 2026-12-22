@@ -703,3 +703,4 @@ time_ist,asset,timeframe,event,details
 22 Dec 14:45 IST,NIFTY,15m,EXIT,"EXIT NIFTY (15m · Intraday) SHORT | Closed at 25,411.10 by breakeven stop. | Trade result: +0.55R (before costs)"
 22 Dec 14:40 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) SHORT | Closed at 82,657.50 by stop loss. | Trade result: -1.02R (before costs)"
 22 Dec 15:00 IST,SENSEX,15m,EXIT,"EXIT SENSEX (15m · Intraday) SHORT | Closed at 82,808.08 by stop loss. | Trade result: -1.35R (before costs)"
+23 Dec 00:25 IST,BTCUSD,5m,SIGNAL,"SELL BTCUSD (5m · Active) | Entry ~45,173.63 | SL 45,299.53 | TP1 45,047.73 (1R, close 50%) | TP2 44,984.78 (1.5R) | Signal bar closed 23 Dec 00:25 IST"
