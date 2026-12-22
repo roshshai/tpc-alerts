@@ -701,3 +701,4 @@ time_ist,asset,timeframe,event,details
 22 Dec 14:35 IST,NIFTY,5m,EXIT,"EXIT NIFTY (5m · Active) SHORT | Closed at 25,404.35 by stop loss. | Trade result: -1.00R (before costs)"
 22 Dec 14:45 IST,XAUUSD,15m,EXIT,"EXIT XAUUSD (15m · Intraday) SHORT | Closed at 3,620.73 by stop loss. | Trade result: -1.00R (before costs) |  | Spot XAUUSD equivalent (futures +15.44 vs spot): | Closed at 3,605.30"
 22 Dec 14:45 IST,NIFTY,15m,EXIT,"EXIT NIFTY (15m · Intraday) SHORT | Closed at 25,411.10 by breakeven stop. | Trade result: +0.55R (before costs)"
+22 Dec 14:40 IST,SENSEX,5m,EXIT,"EXIT SENSEX (5m · Active) SHORT | Closed at 82,657.50 by stop loss. | Trade result: -1.02R (before costs)"
