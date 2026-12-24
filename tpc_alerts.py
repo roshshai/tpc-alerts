@@ -642,7 +642,8 @@ def main():
             name, tf = key.split("|")
             if tr["filled"]:
                 open_lines.append(f"{name} {tf}: {'LONG' if tr['side'] > 0 else 'SHORT'} from {fmt(tr['entry'])}, "
-                                  f"stop {fmt(tr['stop'])}{' (BE)' if tr['done1'] else ''}, TP2 {fmt(tr['t2'])}")
+                                  f"stop {fmt(tr['stop'])}{' (BE)' if tr['done1'] else ''}, "
+                                  f"TP1 {fmt(tr['t1'])}{' (hit, half closed)' if tr['done1'] else ''}, TP2 {fmt(tr['t2'])}")
             else:
                 open_lines.append(f"{name} {tf}: {'BUY' if tr['side'] > 0 else 'SELL'} signal waiting to fill")
         msg = (f"TPC alerts running ({today_ist.strftime('%d %b')}).\n"
