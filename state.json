@@ -36,7 +36,7 @@
   "BTCUSD|15m": {
    "day": 20812,
    "day_losses": 0,
-   "last_bar": 1798140600,
+   "last_bar": 1798141500,
    "trade": {
     "R": 2184.15234375,
     "done1": true,
@@ -53,9 +53,9 @@
    }
   },
   "BTCUSD|1h": {
-   "day": 20811,
+   "day": 20812,
    "day_losses": 0,
-   "last_bar": 1798135200,
+   "last_bar": 1798138800,
    "trade": null
   },
   "BTCUSD|5m": {
