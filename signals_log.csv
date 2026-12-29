@@ -714,3 +714,4 @@ time_ist,asset,timeframe,event,details
 24 Dec 22:30 IST,XAUUSD,15m,EXIT,"EXIT XAUUSD (15m · Intraday) LONG | Closed at 3,644.30 by stop loss. | Trade result: -1.06R (before costs) |  | Spot XAUUSD equivalent (futures +14.38 vs spot): | Closed at 3,629.92"
 28 Dec 19:00 IST,XAUUSD,15m,SIGNAL,"SELL XAUUSD (15m · Intraday) | Entry ~3,599.30 | SL 3,614.10 | TP1 3,584.50 (1R, close 50%) | TP2 3,569.70 (2R) | Signal bar closed 28 Dec 19:00 IST |  | Spot XAUUSD equivalent (futures +14.82 vs spot): | Entry ~ 3,584.48 | SL 3,599.28 | TP1 3,569.68 | TP2 3,554.87"
 29 Dec 05:15 IST,XAUUSD,15m,EXIT,"EXIT XAUUSD (15m · Intraday) SHORT | Closed at 3,615.20 by stop loss. | Trade result: -1.06R (before costs) |  | Spot XAUUSD equivalent (futures +10.49 vs spot): | Closed at 3,604.71"
+29 Dec 12:15 IST,NIFTY,15m,SIGNAL,"SELL NIFTY (15m · Intraday) | Entry ~25,238.00 | SL 25,342.70 | TP1 25,133.30 (1R, close 50%) | TP2 25,028.60 (2R) | Signal bar closed 29 Dec 12:15 IST"
