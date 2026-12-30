@@ -720,3 +720,5 @@ time_ist,asset,timeframe,event,details
 29 Dec 15:15 IST,SENSEX,15m,EXIT,"EXIT SENSEX (15m · Intraday) SHORT | Closed at 81,825.34 by 15:15 square-off. | Trade result: +0.34R (before costs)"
 30 Dec 12:30 IST,NIFTY,15m,SIGNAL,"SELL NIFTY (15m · Intraday) | Entry ~25,195.55 | SL 25,376.85 | TP1 25,014.25 (1R, close 50%) | TP2 24,832.95 (2R) | Signal bar closed 30 Dec 12:30 IST"
 30 Dec 12:30 IST,SENSEX,15m,SIGNAL,"SELL SENSEX (15m · Intraday) | Entry ~82,079.94 | SL 82,591.07 | TP1 81,568.80 (1R, close 50%) | TP2 81,057.67 (2R) | Signal bar closed 30 Dec 12:30 IST"
+30 Dec 15:15 IST,NIFTY,15m,EXIT,"EXIT NIFTY (15m · Intraday) SHORT | Closed at 25,060.15 by 15:15 square-off. | Trade result: +0.75R (before costs)"
+30 Dec 15:15 IST,SENSEX,15m,EXIT,"EXIT SENSEX (15m · Intraday) SHORT | Closed at 81,518.69 by 15:15 square-off. | Trade result: +0.91R (before costs)"
