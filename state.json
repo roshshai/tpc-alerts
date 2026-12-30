@@ -34,9 +34,9 @@
  },
  "keys": {
   "BTCUSD|15m": {
-   "day": 20817,
+   "day": 20818,
    "day_losses": 0,
-   "last_bar": 1798654500,
+   "last_bar": 1798655400,
    "trade": {
     "R": 2184.15234375,
     "done1": true,
