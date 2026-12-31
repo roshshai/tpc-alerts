@@ -38,7 +38,7 @@
   "BTCUSD|15m": {
    "day": 20818,
    "day_losses": 0,
-   "last_bar": 1798739100,
+   "last_bar": 1798740000,
    "trade": {
     "R": 2184.15234375,
     "done1": true,
@@ -105,7 +105,7 @@
   "XAGUSD|15m": {
    "day": 20818,
    "day_losses": 1,
-   "last_bar": 1798736400,
+   "last_bar": 1798740000,
    "trade": null
   },
   "XAGUSD|1h": {
@@ -123,7 +123,7 @@
   "XAUUSD|15m": {
    "day": 20818,
    "day_losses": 1,
-   "last_bar": 1798736400,
+   "last_bar": 1798740000,
    "trade": null
   },
   "XAUUSD|1h": {
