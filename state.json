@@ -36,7 +36,7 @@
   "BTCUSD|15m": {
    "day": 20818,
    "day_losses": 0,
-   "last_bar": 1798697700,
+   "last_bar": 1798698600,
    "trade": {
     "R": 2184.15234375,
     "done1": true,
@@ -67,7 +67,7 @@
   "NIFTY|15m": {
    "day": 20818,
    "day_losses": 0,
-   "last_bar": 1798697700,
+   "last_bar": 1798698600,
    "trade": {
     "R": 80.05595967406043,
     "done1": false,
@@ -86,7 +86,7 @@
   "NIFTY|1h": {
    "day": 20818,
    "day_losses": 0,
-   "last_bar": 1798692300,
+   "last_bar": 1798695900,
    "trade": null
   },
   "NIFTY|5m": {
@@ -98,13 +98,13 @@
   "SENSEX|15m": {
    "day": 20818,
    "day_losses": 0,
-   "last_bar": 1798697700,
+   "last_bar": 1798698600,
    "trade": null
   },
   "SENSEX|1h": {
    "day": 20818,
    "day_losses": 0,
-   "last_bar": 1798692300,
+   "last_bar": 1798695900,
    "trade": null
   },
   "SENSEX|5m": {
