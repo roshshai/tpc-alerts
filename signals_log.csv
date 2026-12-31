@@ -727,3 +727,4 @@ time_ist,asset,timeframe,event,details
 30 Dec 18:45 IST,XAUUSD,15m,EXIT,"EXIT XAUUSD (15m · Intraday) SHORT | Closed at 3,536.60 by TP2 target. | Trade result: +1.50R (before costs) |  | Spot XAUUSD equivalent (futures +11.70 vs spot): | Closed at 3,524.91"
 30 Dec 22:00 IST,XAGUSD,15m,EXIT,EXIT XAGUSD (15m · Intraday) SHORT | Closed at 40.74 by TP2 target. | Trade result: +1.50R (before costs) |  | Spot XAGUSD equivalent (futures +0.26 vs spot): | Closed at 40.48
 31 Dec 11:30 IST,NIFTY,15m,SIGNAL,"SELL NIFTY (15m · Intraday) | Entry ~25,081.90 | SL 25,161.81 | TP1 25,001.99 (1R, close 50%) | TP2 24,922.09 (2R) | Signal bar closed 31 Dec 11:30 IST"
+31 Dec 13:15 IST,NIFTY,15m,EXIT,"EXIT NIFTY (15m · Intraday) SHORT | Closed at 25,161.81 by stop loss. | Trade result: -1.00R (before costs)"
