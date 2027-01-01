@@ -30,13 +30,13 @@
   ]
  },
  "guard": {
-  "day": 20819
+  "day": 20820
  },
  "keys": {
   "BTCUSD|15m": {
    "day": 20819,
    "day_losses": 0,
-   "last_bar": 1798826400,
+   "last_bar": 1798827300,
    "trade": {
     "R": 2184.15234375,
     "done1": true,
